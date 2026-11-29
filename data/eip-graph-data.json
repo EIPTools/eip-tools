@@ -11103,6 +11103,27 @@
       "isERC": false
     },
     {
+      "id": "eip-8523",
+      "eipNo": "8523",
+      "title": "AI Cell Completeness Framework",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8524",
+      "eipNo": "8524",
+      "title": "Cryptographic Proof Attachment",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8525",
+      "eipNo": "8525",
+      "title": "FHE Interaction Framework",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-9000",
       "eipNo": "9000",
       "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
@@ -11110,18 +11131,11 @@
       "isERC": false
     },
     {
-      "id": "eip-9998",
-      "eipNo": "9998",
-      "title": "Cryptographic Proof Attachment",
-      "status": "Draft",
-      "isERC": true
-    },
-    {
       "id": "eip-9999",
       "eipNo": "9999",
-      "title": "AI Cell Completeness Framework",
+      "title": "Post-quantum-ready deposit contract",
       "status": "Draft",
-      "isERC": true
+      "isERC": false
     },
     {
       "id": "eip-12384",
@@ -18371,6 +18385,14 @@
       "target": "eip-1271"
     },
     {
+      "source": "eip-8214",
+      "target": "eip-2612"
+    },
+    {
+      "source": "eip-8214",
+      "target": "eip-3009"
+    },
+    {
       "source": "eip-8215",
       "target": "eip-2718"
     },
@@ -20308,6 +20330,10 @@
     },
     {
       "source": "eip-8434",
+      "target": "eip-55"
+    },
+    {
+      "source": "eip-8434",
       "target": "eip-155"
     },
     {
@@ -21207,6 +21233,10 @@
       "target": "eip-165"
     },
     {
+      "source": "eip-8507",
+      "target": "eip-721"
+    },
+    {
       "source": "eip-8509",
       "target": "eip-6538"
     },
@@ -21395,16 +21425,56 @@
       "target": "eip-8512"
     },
     {
-      "source": "eip-9998",
+      "source": "eip-8523",
       "target": "eip-165"
     },
     {
-      "source": "eip-9999",
-      "target": "eip-165"
-    },
-    {
-      "source": "eip-9999",
+      "source": "eip-8523",
       "target": "eip-6372"
+    },
+    {
+      "source": "eip-8524",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8525",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8525",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8525",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-6110"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7251"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7495"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7688"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7916"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7997"
     },
     {
       "source": "eip-12384",
