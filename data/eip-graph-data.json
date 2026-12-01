@@ -4337,14 +4337,14 @@
       "id": "eip-7495",
       "eipNo": "7495",
       "title": "SSZ ProgressiveContainer",
-      "status": "Review",
+      "status": "Last Call",
       "isERC": false
     },
     {
       "id": "eip-7916",
       "eipNo": "7916",
       "title": "SSZ ProgressiveList",
-      "status": "Review",
+      "status": "Last Call",
       "isERC": false
     },
     {
@@ -6010,7 +6010,7 @@
       "id": "eip-7688",
       "eipNo": "7688",
       "title": "Forward Compatible Consensus Data Structures",
-      "status": "Review",
+      "status": "Last Call",
       "isERC": false
     },
     {
@@ -6465,7 +6465,7 @@
       "id": "eip-7773",
       "eipNo": "7773",
       "title": "Hardfork Meta - Glamsterdam",
-      "status": "Review",
+      "status": "Last Call",
       "isERC": false
     },
     {
@@ -11054,6 +11054,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8514",
+      "eipNo": "8514",
+      "title": "Bounded Storage Credit and Debit",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8515",
       "eipNo": "8515",
       "title": "GPU Collateral Evidence",
@@ -11122,6 +11129,13 @@
       "title": "FHE Interaction Framework",
       "status": "Draft",
       "isERC": true
+    },
+    {
+      "id": "eip-8526",
+      "eipNo": "8526",
+      "title": "SSZ Keccak Merkleization",
+      "status": "Draft",
+      "isERC": false
     },
     {
       "id": "eip-9000",
@@ -19098,6 +19112,10 @@
     },
     {
       "source": "eip-8294",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8294",
       "target": "eip-712"
     },
     {
@@ -21297,6 +21315,18 @@
       "target": "eip-8411"
     },
     {
+      "source": "eip-8514",
+      "target": "eip-2200"
+    },
+    {
+      "source": "eip-8514",
+      "target": "eip-2929"
+    },
+    {
+      "source": "eip-8514",
+      "target": "eip-3529"
+    },
+    {
       "source": "eip-8515",
       "target": "eip-712"
     },
@@ -21447,6 +21477,18 @@
     {
       "source": "eip-8525",
       "target": "eip-1271"
+    },
+    {
+      "source": "eip-8526",
+      "target": "eip-7495"
+    },
+    {
+      "source": "eip-8526",
+      "target": "eip-7916"
+    },
+    {
+      "source": "eip-8526",
+      "target": "eip-8016"
     },
     {
       "source": "eip-9999",
