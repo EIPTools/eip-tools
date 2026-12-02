@@ -11138,6 +11138,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8527",
+      "eipNo": "8527",
+      "title": "Serial-Numbered ERC-20 Tokens",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-9000",
       "eipNo": "9000",
       "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
@@ -18608,15 +18615,7 @@
     },
     {
       "source": "eip-8234",
-      "target": "eip-712"
-    },
-    {
-      "source": "eip-8234",
       "target": "eip-721"
-    },
-    {
-      "source": "eip-8234",
-      "target": "eip-5521"
     },
     {
       "source": "eip-8235",
@@ -21489,6 +21488,18 @@
     {
       "source": "eip-8526",
       "target": "eip-8016"
+    },
+    {
+      "source": "eip-8527",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8527",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8527",
+      "target": "eip-6093"
     },
     {
       "source": "eip-9999",
