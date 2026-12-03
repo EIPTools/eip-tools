@@ -10532,7 +10532,7 @@
       "id": "eip-8436",
       "eipNo": "8436",
       "title": "Agent Collective Decision Framework",
-      "status": "Draft",
+      "status": "Review",
       "isERC": true
     },
     {
@@ -11143,6 +11143,27 @@
       "title": "Serial-Numbered ERC-20 Tokens",
       "status": "Draft",
       "isERC": true
+    },
+    {
+      "id": "eip-8528",
+      "eipNo": "8528",
+      "title": "Non-Self-Authorizing State Transitions",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8529",
+      "eipNo": "8529",
+      "title": "Fast leanVM Proof Broadcast (WOOF)",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8530",
+      "eipNo": "8530",
+      "title": "Post-Quantum Consensus Signatures",
+      "status": "Draft",
+      "isERC": false
     },
     {
       "id": "eip-9000",
@@ -15923,7 +15944,19 @@
     },
     {
       "source": "eip-7805",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-7805",
       "target": "eip-7732"
+    },
+    {
+      "source": "eip-7805",
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-7805",
+      "target": "eip-7934"
     },
     {
       "source": "eip-7805",
@@ -20615,6 +20648,10 @@
     },
     {
       "source": "eip-8458",
+      "target": "eip-55"
+    },
+    {
+      "source": "eip-8458",
       "target": "eip-165"
     },
     {
@@ -20688,6 +20725,10 @@
     {
       "source": "eip-8463",
       "target": "eip-721"
+    },
+    {
+      "source": "eip-8463",
+      "target": "eip-8376"
     },
     {
       "source": "eip-8464",
@@ -21500,6 +21541,26 @@
     {
       "source": "eip-8527",
       "target": "eip-6093"
+    },
+    {
+      "source": "eip-8529",
+      "target": "eip-8450"
+    },
+    {
+      "source": "eip-8530",
+      "target": "eip-7732"
+    },
+    {
+      "source": "eip-8530",
+      "target": "eip-8025"
+    },
+    {
+      "source": "eip-8530",
+      "target": "eip-8205"
+    },
+    {
+      "source": "eip-8530",
+      "target": "eip-8483"
     },
     {
       "source": "eip-9999",
