@@ -11166,6 +11166,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8531",
+      "eipNo": "8531",
+      "title": "EL-Triggered Validator Voluntary Exits",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-9000",
       "eipNo": "9000",
       "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
@@ -21383,6 +21390,14 @@
       "target": "eip-165"
     },
     {
+      "source": "eip-8516",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8516",
+      "target": "eip-1271"
+    },
+    {
       "source": "eip-8518",
       "target": "eip-2481"
     },
@@ -21561,6 +21576,22 @@
     {
       "source": "eip-8530",
       "target": "eip-8483"
+    },
+    {
+      "source": "eip-8531",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-8531",
+      "target": "eip-7732"
+    },
+    {
+      "source": "eip-8531",
+      "target": "eip-8483"
+    },
+    {
+      "source": "eip-8531",
+      "target": "eip-8530"
     },
     {
       "source": "eip-9999",
