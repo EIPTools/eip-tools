@@ -11173,6 +11173,83 @@
       "isERC": false
     },
     {
+      "id": "eip-8535",
+      "eipNo": "8535",
+      "title": "Content-Addressed Proof Verifier Registry",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8536",
+      "eipNo": "8536",
+      "title": "Swarm Task Recruitment",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8537",
+      "eipNo": "8537",
+      "title": "Agent Coevolution",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8538",
+      "eipNo": "8538",
+      "title": "Custodied Physical Asset Redemption",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8800",
+      "eipNo": "8800",
+      "title": "Precompiles for SLH-DSA Verification",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8801",
+      "eipNo": "8801",
+      "title": "Post-Quantum Account",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8802",
+      "eipNo": "8802",
+      "title": "Post-Quantum Typed Data Signatures",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8803",
+      "eipNo": "8803",
+      "title": "Post-Quantum Encryption to an Account",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8804",
+      "eipNo": "8804",
+      "title": "Cryptographic Capability Declaration",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8810",
+      "eipNo": "8810",
+      "title": "Post-Quantum Recovery Registry",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8811",
+      "eipNo": "8811",
+      "title": "Restricted Cold Storage Vault",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-9000",
       "eipNo": "9000",
       "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
@@ -21596,6 +21673,122 @@
     {
       "source": "eip-8531",
       "target": "eip-8530"
+    },
+    {
+      "source": "eip-8535",
+      "target": "eip-150"
+    },
+    {
+      "source": "eip-8535",
+      "target": "eip-1052"
+    },
+    {
+      "source": "eip-8535",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8536",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8536",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8536",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-8536",
+      "target": "eip-6372"
+    },
+    {
+      "source": "eip-8536",
+      "target": "eip-8414"
+    },
+    {
+      "source": "eip-8536",
+      "target": "eip-8447"
+    },
+    {
+      "source": "eip-8537",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8538",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8538",
+      "target": "eip-721"
+    },
+    {
+      "source": "eip-8538",
+      "target": "eip-4906"
+    },
+    {
+      "source": "eip-8538",
+      "target": "eip-5192"
+    },
+    {
+      "source": "eip-8801",
+      "target": "eip-4337"
+    },
+    {
+      "source": "eip-8801",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8801",
+      "target": "eip-8355"
+    },
+    {
+      "source": "eip-8802",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8802",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-8802",
+      "target": "eip-8355"
+    },
+    {
+      "source": "eip-8804",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8810",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8810",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-8810",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8810",
+      "target": "eip-7932"
+    },
+    {
+      "source": "eip-8811",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8811",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8811",
+      "target": "eip-1153"
+    },
+    {
+      "source": "eip-8811",
+      "target": "eip-3855"
     },
     {
       "source": "eip-9999",
