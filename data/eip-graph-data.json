@@ -4334,6 +4334,13 @@
       "isERC": false
     },
     {
+      "id": "eip-6493",
+      "eipNo": "6493",
+      "title": "SSZ transaction signature scheme",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-7495",
       "eipNo": "7495",
       "title": "SSZ ProgressiveContainer",
@@ -4418,9 +4425,9 @@
       "isERC": true
     },
     {
-      "id": "eip-6493",
-      "eipNo": "6493",
-      "title": "SSZ transaction signature scheme",
+      "id": "eip-8526",
+      "eipNo": "8526",
+      "title": "SSZ Keccak Merkleization",
       "status": "Draft",
       "isERC": false
     },
@@ -11131,13 +11138,6 @@
       "isERC": true
     },
     {
-      "id": "eip-8526",
-      "eipNo": "8526",
-      "title": "SSZ Keccak Merkleization",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
       "id": "eip-8527",
       "eipNo": "8527",
       "title": "Serial-Numbered ERC-20 Tokens",
@@ -11173,6 +11173,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8534",
+      "eipNo": "8534",
+      "title": "Redeemable Dual Nature Token Pair",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8535",
       "eipNo": "8535",
       "title": "Content-Addressed Proof Verifier Registry",
@@ -11196,16 +11203,30 @@
     {
       "id": "eip-8538",
       "eipNo": "8538",
+      "title": "Precompiles for SLH-DSA Verification",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8544",
+      "eipNo": "8544",
       "title": "Custodied Physical Asset Redemption",
       "status": "Draft",
       "isERC": true
     },
     {
-      "id": "eip-8800",
-      "eipNo": "8800",
-      "title": "Precompiles for SLH-DSA Verification",
+      "id": "eip-8545",
+      "eipNo": "8545",
+      "title": "Restricted Cold Storage Vault",
       "status": "Draft",
-      "isERC": false
+      "isERC": true
+    },
+    {
+      "id": "eip-8546",
+      "eipNo": "8546",
+      "title": "TRUST - Typed Regulatory Uniformity",
+      "status": "Draft",
+      "isERC": true
     },
     {
       "id": "eip-8801",
@@ -11243,9 +11264,9 @@
       "isERC": true
     },
     {
-      "id": "eip-8811",
-      "eipNo": "8811",
-      "title": "Restricted Cold Storage Vault",
+      "id": "eip-8812",
+      "eipNo": "8812",
+      "title": "Post-Quantum Agent Attestations",
       "status": "Draft",
       "isERC": true
     },
@@ -11259,9 +11280,9 @@
     {
       "id": "eip-9999",
       "eipNo": "9999",
-      "title": "Redeemable Dual Nature Token Pair",
+      "title": "Post-quantum-ready deposit contract",
       "status": "Draft",
-      "isERC": true
+      "isERC": false
     },
     {
       "id": "eip-12384",
@@ -13956,6 +13977,10 @@
     },
     {
       "source": "eip-6404",
+      "target": "eip-6493"
+    },
+    {
+      "source": "eip-6404",
       "target": "eip-7495"
     },
     {
@@ -14052,11 +14077,7 @@
     },
     {
       "source": "eip-6493",
-      "target": "eip-6404"
-    },
-    {
-      "source": "eip-6493",
-      "target": "eip-6466"
+      "target": "eip-8526"
     },
     {
       "source": "eip-6538",
@@ -21675,6 +21696,18 @@
       "target": "eip-8530"
     },
     {
+      "source": "eip-8534",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8534",
+      "target": "eip-721"
+    },
+    {
+      "source": "eip-8534",
+      "target": "eip-7631"
+    },
+    {
       "source": "eip-8535",
       "target": "eip-150"
     },
@@ -21715,20 +21748,56 @@
       "target": "eip-165"
     },
     {
-      "source": "eip-8538",
+      "source": "eip-8544",
       "target": "eip-165"
     },
     {
-      "source": "eip-8538",
+      "source": "eip-8544",
       "target": "eip-721"
     },
     {
-      "source": "eip-8538",
+      "source": "eip-8544",
       "target": "eip-4906"
     },
     {
-      "source": "eip-8538",
+      "source": "eip-8544",
       "target": "eip-5192"
+    },
+    {
+      "source": "eip-8545",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8545",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8545",
+      "target": "eip-1153"
+    },
+    {
+      "source": "eip-8545",
+      "target": "eip-3855"
+    },
+    {
+      "source": "eip-8546",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8546",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8546",
+      "target": "eip-3643"
+    },
+    {
+      "source": "eip-8546",
+      "target": "eip-7943"
+    },
+    {
+      "source": "eip-8546",
+      "target": "eip-8319"
     },
     {
       "source": "eip-8801",
@@ -21775,32 +21844,40 @@
       "target": "eip-7932"
     },
     {
-      "source": "eip-8811",
-      "target": "eip-20"
+      "source": "eip-8812",
+      "target": "eip-712"
     },
     {
-      "source": "eip-8811",
-      "target": "eip-165"
-    },
-    {
-      "source": "eip-8811",
-      "target": "eip-1153"
-    },
-    {
-      "source": "eip-8811",
-      "target": "eip-3855"
+      "source": "eip-8812",
+      "target": "eip-8004"
     },
     {
       "source": "eip-9999",
-      "target": "eip-20"
+      "target": "eip-6110"
     },
     {
       "source": "eip-9999",
-      "target": "eip-721"
+      "target": "eip-7251"
     },
     {
       "source": "eip-9999",
-      "target": "eip-7631"
+      "target": "eip-7495"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7688"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7916"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-7997"
     },
     {
       "source": "eip-12384",
