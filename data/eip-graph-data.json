@@ -11229,6 +11229,13 @@
       "isERC": true
     },
     {
+      "id": "eip-8547",
+      "eipNo": "8547",
+      "title": "Post-Quantum Agent Attestations",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -11264,13 +11271,6 @@
       "isERC": true
     },
     {
-      "id": "eip-8812",
-      "eipNo": "8812",
-      "title": "Post-Quantum Agent Attestations",
-      "status": "Draft",
-      "isERC": true
-    },
-    {
       "id": "eip-9000",
       "eipNo": "9000",
       "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
@@ -11280,9 +11280,9 @@
     {
       "id": "eip-9999",
       "eipNo": "9999",
-      "title": "Post-quantum-ready deposit contract",
+      "title": "Agent Trial Balance",
       "status": "Draft",
-      "isERC": false
+      "isERC": true
     },
     {
       "id": "eip-12384",
@@ -21800,6 +21800,14 @@
       "target": "eip-8319"
     },
     {
+      "source": "eip-8547",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8547",
+      "target": "eip-8004"
+    },
+    {
       "source": "eip-8801",
       "target": "eip-4337"
     },
@@ -21844,40 +21852,12 @@
       "target": "eip-7932"
     },
     {
-      "source": "eip-8812",
-      "target": "eip-712"
-    },
-    {
-      "source": "eip-8812",
-      "target": "eip-8004"
+      "source": "eip-9999",
+      "target": "eip-165"
     },
     {
       "source": "eip-9999",
-      "target": "eip-6110"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7251"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7495"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7685"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7688"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7916"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7997"
+      "target": "eip-8454"
     },
     {
       "source": "eip-12384",
