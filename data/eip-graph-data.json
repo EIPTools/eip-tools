@@ -3,8 +3,22 @@
     {
       "id": "eip-0",
       "eipNo": "0",
-      "title": "ZKMeta Metadata Interface",
+      "title": "Verifiable Inference and Action Gating",
       "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-165",
+      "eipNo": "165",
+      "title": "Standard Interface Detection",
+      "status": "Final",
+      "isERC": true
+    },
+    {
+      "id": "eip-712",
+      "eipNo": "712",
+      "title": "Typed structured data hashing and signing",
+      "status": "Final",
       "isERC": false
     },
     {
@@ -186,13 +200,6 @@
       "id": "eip-162",
       "eipNo": "162",
       "title": "Initial ENS Hash Registrar",
-      "status": "Final",
-      "isERC": true
-    },
-    {
-      "id": "eip-165",
-      "eipNo": "165",
-      "title": "Standard Interface Detection",
       "status": "Final",
       "isERC": true
     },
@@ -473,13 +480,6 @@
       "id": "eip-706",
       "eipNo": "706",
       "title": "DEVp2p snappy compression",
-      "status": "Final",
-      "isERC": false
-    },
-    {
-      "id": "eip-712",
-      "eipNo": "712",
-      "title": "Typed structured data hashing and signing",
       "status": "Final",
       "isERC": false
     },
@@ -9909,7 +9909,7 @@
       "id": "eip-8330",
       "eipNo": "8330",
       "title": "Subject-Linked NAV Snapshot Oracle",
-      "status": "Last Call",
+      "status": "Final",
       "isERC": true
     },
     {
@@ -11173,6 +11173,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8532",
+      "eipNo": "8532",
+      "title": "Finality Participation Cap",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8534",
       "eipNo": "8534",
       "title": "Redeemable Dual Nature Token Pair",
@@ -11246,6 +11253,20 @@
       "id": "eip-8548",
       "eipNo": "8548",
       "title": "Agent Trial Balance",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8549",
+      "eipNo": "8549",
+      "title": "Post-Quantum Account Facts",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8553",
+      "eipNo": "8553",
+      "title": "Chained Winternitz One-Time Keys",
       "status": "Draft",
       "isERC": true
     },
@@ -11342,6 +11363,14 @@
     }
   ],
   "links": [
+    {
+      "source": "eip-0",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-0",
+      "target": "eip-712"
+    },
     {
       "source": "eip-165",
       "target": "eip-214"
@@ -21703,6 +21732,14 @@
       "target": "eip-8530"
     },
     {
+      "source": "eip-8532",
+      "target": "eip-7251"
+    },
+    {
+      "source": "eip-8532",
+      "target": "eip-8530"
+    },
+    {
       "source": "eip-8534",
       "target": "eip-20"
     },
@@ -21841,6 +21878,26 @@
     {
       "source": "eip-8548",
       "target": "eip-8454"
+    },
+    {
+      "source": "eip-8549",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8549",
+      "target": "eip-4337"
+    },
+    {
+      "source": "eip-8553",
+      "target": "eip-4337"
+    },
+    {
+      "source": "eip-8553",
+      "target": "eip-7579"
+    },
+    {
+      "source": "eip-8553",
+      "target": "eip-7913"
     },
     {
       "source": "eip-8801",
