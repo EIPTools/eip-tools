@@ -11208,6 +11208,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8543",
+      "eipNo": "8543",
+      "title": "Post-Quantum Recovery Registry",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8544",
       "eipNo": "8544",
       "title": "Custodied Physical Asset Redemption",
@@ -11267,13 +11274,6 @@
       "id": "eip-8804",
       "eipNo": "8804",
       "title": "Cryptographic Capability Declaration",
-      "status": "Draft",
-      "isERC": true
-    },
-    {
-      "id": "eip-8810",
-      "eipNo": "8810",
-      "title": "Post-Quantum Recovery Registry",
       "status": "Draft",
       "isERC": true
     },
@@ -21755,6 +21755,22 @@
       "target": "eip-165"
     },
     {
+      "source": "eip-8543",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8543",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-8543",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8543",
+      "target": "eip-7932"
+    },
+    {
       "source": "eip-8544",
       "target": "eip-165"
     },
@@ -21777,6 +21793,10 @@
     {
       "source": "eip-8545",
       "target": "eip-165"
+    },
+    {
+      "source": "eip-8545",
+      "target": "eip-1014"
     },
     {
       "source": "eip-8545",
@@ -21849,22 +21869,6 @@
     {
       "source": "eip-8804",
       "target": "eip-165"
-    },
-    {
-      "source": "eip-8810",
-      "target": "eip-712"
-    },
-    {
-      "source": "eip-8810",
-      "target": "eip-1271"
-    },
-    {
-      "source": "eip-8810",
-      "target": "eip-7702"
-    },
-    {
-      "source": "eip-8810",
-      "target": "eip-7932"
     },
     {
       "source": "eip-9999",
