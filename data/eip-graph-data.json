@@ -8565,14 +8565,14 @@
       "id": "eip-8122",
       "eipNo": "8122",
       "title": "Minimal Agent Registry",
-      "status": "Draft",
+      "status": "Withdrawn",
       "isERC": true
     },
     {
       "id": "eip-8127",
       "eipNo": "8127",
       "title": "Human Readable Token Identifiers",
-      "status": "Draft",
+      "status": "Withdrawn",
       "isERC": true
     },
     {
@@ -8698,7 +8698,7 @@
       "id": "eip-8143",
       "eipNo": "8143",
       "title": "Smart Credential Resolution Interface",
-      "status": "Draft",
+      "status": "Withdrawn",
       "isERC": true
     },
     {
@@ -11260,6 +11260,20 @@
       "id": "eip-8549",
       "eipNo": "8549",
       "title": "Post-Quantum Account Facts",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8550",
+      "eipNo": "8550",
+      "title": "Common Signature Representations",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8552",
+      "eipNo": "8552",
+      "title": "Winner-Only Weighted Voting",
       "status": "Draft",
       "isERC": true
     },
@@ -17260,10 +17274,6 @@
       "target": "eip-7930"
     },
     {
-      "source": "eip-8048",
-      "target": "eip-8119"
-    },
-    {
       "source": "eip-8049",
       "target": "eip-20"
     },
@@ -19708,6 +19718,10 @@
       "target": "eip-1155"
     },
     {
+      "source": "eip-8353",
+      "target": "eip-165"
+    },
+    {
       "source": "eip-8354",
       "target": "eip-165"
     },
@@ -21886,6 +21900,10 @@
     {
       "source": "eip-8549",
       "target": "eip-4337"
+    },
+    {
+      "source": "eip-8552",
+      "target": "eip-6372"
     },
     {
       "source": "eip-8553",
