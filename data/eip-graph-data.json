@@ -3,22 +3,8 @@
     {
       "id": "eip-0",
       "eipNo": "0",
-      "title": "Verifiable Inference and Action Gating",
+      "title": "ZKMeta Metadata Interface",
       "status": "Draft",
-      "isERC": true
-    },
-    {
-      "id": "eip-165",
-      "eipNo": "165",
-      "title": "Standard Interface Detection",
-      "status": "Final",
-      "isERC": true
-    },
-    {
-      "id": "eip-712",
-      "eipNo": "712",
-      "title": "Typed structured data hashing and signing",
-      "status": "Final",
       "isERC": false
     },
     {
@@ -200,6 +186,13 @@
       "id": "eip-162",
       "eipNo": "162",
       "title": "Initial ENS Hash Registrar",
+      "status": "Final",
+      "isERC": true
+    },
+    {
+      "id": "eip-165",
+      "eipNo": "165",
+      "title": "Standard Interface Detection",
       "status": "Final",
       "isERC": true
     },
@@ -480,6 +473,13 @@
       "id": "eip-706",
       "eipNo": "706",
       "title": "DEVp2p snappy compression",
+      "status": "Final",
+      "isERC": false
+    },
+    {
+      "id": "eip-712",
+      "eipNo": "712",
+      "title": "Typed structured data hashing and signing",
       "status": "Final",
       "isERC": false
     },
@@ -8950,7 +8950,14 @@
       "id": "eip-8182",
       "eipNo": "8182",
       "title": "Private ETH and ERC-20 Transfers",
-      "status": "Review",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8288",
+      "eipNo": "8288",
+      "title": "In-mempool signature and proof aggregation",
+      "status": "Draft",
       "isERC": false
     },
     {
@@ -9612,13 +9619,6 @@
       "isERC": true
     },
     {
-      "id": "eip-8288",
-      "eipNo": "8288",
-      "title": "In-mempool signature and proof aggregation",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
       "id": "eip-8289",
       "eipNo": "8289",
       "title": "Multi-block Access List Warming",
@@ -9635,7 +9635,7 @@
     {
       "id": "eip-8291",
       "eipNo": "8291",
-      "title": "SIWE-Gated NFT Media URI",
+      "title": "Post-Quantum Privacy Pool (EIP-8288)",
       "status": "Draft",
       "isERC": true
     },
@@ -10305,6 +10305,20 @@
       "isERC": true
     },
     {
+      "id": "eip-8394",
+      "eipNo": "8394",
+      "title": "Post-quantum-ready deposit contract",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8483",
+      "eipNo": "8483",
+      "title": "Post-Quantum Material Registration",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8395",
       "eipNo": "8395",
       "title": "Delegated Signed HTTP Requests",
@@ -10865,13 +10879,6 @@
       "isERC": true
     },
     {
-      "id": "eip-8483",
-      "eipNo": "8483",
-      "title": "Post-Quantum Material Registration",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
       "id": "eip-8484",
       "eipNo": "8484",
       "title": "SLOTDURATION Opcode",
@@ -11320,13 +11327,6 @@
       "isERC": false
     },
     {
-      "id": "eip-9999",
-      "eipNo": "9999",
-      "title": "Post-quantum-ready deposit contract",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
       "id": "eip-12384",
       "eipNo": "12384",
       "title": "Escalating gas for repeated calls",
@@ -11377,14 +11377,6 @@
     }
   ],
   "links": [
-    {
-      "source": "eip-0",
-      "target": "eip-165"
-    },
-    {
-      "source": "eip-0",
-      "target": "eip-712"
-    },
     {
       "source": "eip-165",
       "target": "eip-214"
@@ -16258,6 +16250,10 @@
       "target": "eip-7702"
     },
     {
+      "source": "eip-7851",
+      "target": "eip-8038"
+    },
+    {
       "source": "eip-7858",
       "target": "eip-165"
     },
@@ -17991,6 +17987,10 @@
     },
     {
       "source": "eip-8141",
+      "target": "eip-7851"
+    },
+    {
+      "source": "eip-8141",
       "target": "eip-7976"
     },
     {
@@ -18288,6 +18288,26 @@
     {
       "source": "eip-8182",
       "target": "eip-20"
+    },
+    {
+      "source": "eip-8182",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-8182",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-8182",
+      "target": "eip-8250"
+    },
+    {
+      "source": "eip-8182",
+      "target": "eip-8272"
+    },
+    {
+      "source": "eip-8182",
+      "target": "eip-8288"
     },
     {
       "source": "eip-8183",
@@ -19279,23 +19299,7 @@
     },
     {
       "source": "eip-8291",
-      "target": "eip-20"
-    },
-    {
-      "source": "eip-8291",
-      "target": "eip-721"
-    },
-    {
-      "source": "eip-8291",
-      "target": "eip-1155"
-    },
-    {
-      "source": "eip-8291",
-      "target": "eip-1271"
-    },
-    {
-      "source": "eip-8291",
-      "target": "eip-4361"
+      "target": "eip-8288"
     },
     {
       "source": "eip-8294",
@@ -19456,6 +19460,10 @@
     {
       "source": "eip-8315",
       "target": "eip-5982"
+    },
+    {
+      "source": "eip-8317",
+      "target": "eip-1967"
     },
     {
       "source": "eip-8317",
@@ -19879,19 +19887,11 @@
     },
     {
       "source": "eip-8361",
-      "target": "eip-7805"
-    },
-    {
-      "source": "eip-8361",
       "target": "eip-8141"
     },
     {
       "source": "eip-8361",
       "target": "eip-8288"
-    },
-    {
-      "source": "eip-8361",
-      "target": "eip-8369"
     },
     {
       "source": "eip-8365",
@@ -20128,6 +20128,34 @@
     {
       "source": "eip-8393",
       "target": "eip-1155"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-1559"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-6110"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-7002"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-7251"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-8394",
+      "target": "eip-8483"
     },
     {
       "source": "eip-8395",
@@ -21940,34 +21968,6 @@
     {
       "source": "eip-8804",
       "target": "eip-165"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-6110"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7251"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7495"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7685"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7688"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7916"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7997"
     },
     {
       "source": "eip-12384",
