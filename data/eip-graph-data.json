@@ -9710,13 +9710,6 @@
       "isERC": true
     },
     {
-      "id": "eip-8302",
-      "eipNo": "8302",
-      "title": "Private Fungible Tokens",
-      "status": "Draft",
-      "isERC": true
-    },
-    {
       "id": "eip-8303",
       "eipNo": "8303",
       "title": "Contract Version",
@@ -10489,7 +10482,7 @@
     {
       "id": "eip-8425",
       "eipNo": "8425",
-      "title": "Quantum Freeze and Account Recovery",
+      "title": "secp256k1 Retirement and Account Recovery",
       "status": "Draft",
       "isERC": false
     },
@@ -11278,6 +11271,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8551",
+      "eipNo": "8551",
+      "title": "Verifiable Inference and Action Gating",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8552",
       "eipNo": "8552",
       "title": "Winner-Only Weighted Voting",
@@ -11290,6 +11290,20 @@
       "title": "Chained Winternitz One-Time Keys",
       "status": "Draft",
       "isERC": true
+    },
+    {
+      "id": "eip-8555",
+      "eipNo": "8555",
+      "title": "State Gas Refill on SELFDESTRUCT",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8558",
+      "eipNo": "8558",
+      "title": "Post-Quantum Consensus Without Aggregation",
+      "status": "Draft",
+      "isERC": false
     },
     {
       "id": "eip-8801",
@@ -20431,11 +20445,23 @@
     },
     {
       "source": "eip-8425",
-      "target": "eip-8141"
+      "target": "eip-7851"
     },
     {
       "source": "eip-8425",
-      "target": "eip-8298"
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-8425",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-8425",
+      "target": "eip-8038"
+    },
+    {
+      "source": "eip-8425",
+      "target": "eip-8141"
     },
     {
       "source": "eip-8426",
@@ -21926,6 +21952,14 @@
       "target": "eip-4337"
     },
     {
+      "source": "eip-8551",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8551",
+      "target": "eip-712"
+    },
+    {
       "source": "eip-8552",
       "target": "eip-6372"
     },
@@ -21940,6 +21974,50 @@
     {
       "source": "eip-8553",
       "target": "eip-7913"
+    },
+    {
+      "source": "eip-8555",
+      "target": "eip-6780"
+    },
+    {
+      "source": "eip-8555",
+      "target": "eip-7778"
+    },
+    {
+      "source": "eip-8555",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-8555",
+      "target": "eip-8246"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-7251"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-7732"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-8061"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-8148"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-8205"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-8483"
+    },
+    {
+      "source": "eip-8558",
+      "target": "eip-8530"
     },
     {
       "source": "eip-8801",
