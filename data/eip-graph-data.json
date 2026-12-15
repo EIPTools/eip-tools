@@ -9817,7 +9817,7 @@
     {
       "id": "eip-8318",
       "eipNo": "8318",
-      "title": "Tokenized fund lifecycle metadata",
+      "title": "Tokenized Fund Lifecycle Metadata",
       "status": "Draft",
       "isERC": true
     },
@@ -10286,7 +10286,7 @@
     {
       "id": "eip-8391",
       "eipNo": "8391",
-      "title": "Execution Delegation Framework",
+      "title": "Asset Status Interface for Tokenized Assets",
       "status": "Draft",
       "isERC": true
     },
@@ -11299,9 +11299,23 @@
       "isERC": false
     },
     {
+      "id": "eip-8556",
+      "eipNo": "8556",
+      "title": "Post-Quantum Privacy Pool (EIP-8288)",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8558",
       "eipNo": "8558",
-      "title": "Post-Quantum Consensus Without Aggregation",
+      "title": "Post-Quantum Orbit Consensus",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8559",
+      "eipNo": "8559",
+      "title": "leanXMSS Signing Protection Interchange",
       "status": "Draft",
       "isERC": false
     },
@@ -19916,10 +19930,6 @@
       "target": "eip-7251"
     },
     {
-      "source": "eip-8365",
-      "target": "eip-7732"
-    },
-    {
       "source": "eip-8366",
       "target": "eip-712"
     },
@@ -20129,11 +20139,11 @@
     },
     {
       "source": "eip-8391",
-      "target": "eip-1271"
+      "target": "eip-20"
     },
     {
       "source": "eip-8391",
-      "target": "eip-5313"
+      "target": "eip-165"
     },
     {
       "source": "eip-8393",
@@ -21992,6 +22002,10 @@
       "target": "eip-8246"
     },
     {
+      "source": "eip-8556",
+      "target": "eip-8288"
+    },
+    {
       "source": "eip-8558",
       "target": "eip-7251"
     },
@@ -22017,6 +22031,18 @@
     },
     {
       "source": "eip-8558",
+      "target": "eip-8530"
+    },
+    {
+      "source": "eip-8559",
+      "target": "eip-3076"
+    },
+    {
+      "source": "eip-8559",
+      "target": "eip-8483"
+    },
+    {
+      "source": "eip-8559",
       "target": "eip-8530"
     },
     {
