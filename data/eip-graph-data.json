@@ -1529,8 +1529,22 @@
     {
       "id": "eip-1930",
       "eipNo": "1930",
-      "title": "CALLs with strict gas semantic. Revert if not enough gas available.",
-      "status": "Stagnant",
+      "title": "Gas-Guaranteed CALL Variants",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8037",
+      "eipNo": "8037",
+      "title": "State Creation Gas Cost Increase",
+      "status": "Last Call",
+      "isERC": false
+    },
+    {
+      "id": "eip-8141",
+      "eipNo": "8141",
+      "title": "Frame Transaction",
+      "status": "Draft",
       "isERC": false
     },
     {
@@ -2265,13 +2279,6 @@
       "id": "eip-7928",
       "eipNo": "7928",
       "title": "Block-Level Access Lists",
-      "status": "Last Call",
-      "isERC": false
-    },
-    {
-      "id": "eip-8037",
-      "eipNo": "8037",
-      "title": "State Creation Gas Cost Increase",
       "status": "Last Call",
       "isERC": false
     },
@@ -7246,13 +7253,6 @@
       "isERC": false
     },
     {
-      "id": "eip-8141",
-      "eipNo": "8141",
-      "title": "Frame Transaction",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
       "id": "eip-8250",
       "eipNo": "8250",
       "title": "Keyed Nonces for Frame Transactions",
@@ -10286,7 +10286,7 @@
     {
       "id": "eip-8391",
       "eipNo": "8391",
-      "title": "Asset Status Interface for Tokenized Assets",
+      "title": "Execution Delegation Framework",
       "status": "Draft",
       "isERC": true
     },
@@ -12008,6 +12008,18 @@
     {
       "source": "eip-1923",
       "target": "eip-197"
+    },
+    {
+      "source": "eip-1930",
+      "target": "eip-150"
+    },
+    {
+      "source": "eip-1930",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-1930",
+      "target": "eip-8141"
     },
     {
       "source": "eip-1948",
@@ -19482,6 +19494,18 @@
       "target": "eip-165"
     },
     {
+      "source": "eip-8313",
+      "target": "eip-4337"
+    },
+    {
+      "source": "eip-8313",
+      "target": "eip-5792"
+    },
+    {
+      "source": "eip-8313",
+      "target": "eip-7702"
+    },
+    {
       "source": "eip-8314",
       "target": "eip-7820"
     },
@@ -20139,11 +20163,11 @@
     },
     {
       "source": "eip-8391",
-      "target": "eip-20"
+      "target": "eip-1271"
     },
     {
       "source": "eip-8391",
-      "target": "eip-165"
+      "target": "eip-5313"
     },
     {
       "source": "eip-8393",
