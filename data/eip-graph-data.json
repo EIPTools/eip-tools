@@ -10286,7 +10286,7 @@
     {
       "id": "eip-8391",
       "eipNo": "8391",
-      "title": "Execution Delegation Framework",
+      "title": "Asset Status Interface for Tokenized Assets",
       "status": "Draft",
       "isERC": true
     },
@@ -11316,6 +11316,20 @@
       "id": "eip-8559",
       "eipNo": "8559",
       "title": "leanXMSS Signing Protection Interchange",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8560",
+      "eipNo": "8560",
+      "title": "Limit Attester Slashing Size",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8561",
+      "eipNo": "8561",
+      "title": "Raise Maximum Effective Balance to 8192 ETH",
       "status": "Draft",
       "isERC": false
     },
@@ -20163,11 +20177,11 @@
     },
     {
       "source": "eip-8391",
-      "target": "eip-1271"
+      "target": "eip-20"
     },
     {
       "source": "eip-8391",
-      "target": "eip-5313"
+      "target": "eip-165"
     },
     {
       "source": "eip-8393",
@@ -22068,6 +22082,10 @@
     {
       "source": "eip-8559",
       "target": "eip-8530"
+    },
+    {
+      "source": "eip-8561",
+      "target": "eip-7251"
     },
     {
       "source": "eip-8801",
