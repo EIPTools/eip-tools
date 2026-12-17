@@ -10,16 +10,18 @@ const EIPGraph = dynamic(() => import("./EIPGraph"), {
 
 export const EIPGraphWrapper = ({
   isEmbedded = false,
+  isPlayer = false,
   height,
   width,
 }: {
   isEmbedded?: boolean;
+  isPlayer?: boolean;
   height?: number;
   width?: number;
 }) => {
   return (
     <EIPGraphErrorBoundary isEmbedded={isEmbedded}>
-      <EIPGraph isEmbedded={isEmbedded} height={height} width={width} />
+      <EIPGraph isEmbedded={isEmbedded} isPlayer={isPlayer} height={height} width={width} />
     </EIPGraphErrorBoundary>
   );
 };

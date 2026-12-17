@@ -2,6 +2,19 @@
 const nextConfig = {
   reactStrictMode: false,
   optimizeFonts: true,
+  async headers() {
+    return [
+      {
+        source: "/embed/graph",
+        headers: [
+          {
+            key: "Content-Security-Policy",
+            value: "frame-ancestors 'self' https://x.com https://*.x.com https://twitter.com https://*.twitter.com",
+          },
+        ],
+      },
+    ];
+  },
   experimental: {
     outputFileTracingIncludes: {
       "/*": [

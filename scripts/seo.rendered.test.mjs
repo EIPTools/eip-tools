@@ -68,3 +68,24 @@ for (const path of paths) {
     assert.doesNotMatch(html, /(?:content|href)="undefined\//);
   });
 }
+
+test('/graph advertises an HTML player that X can frame', async () => {
+  const response = await fetch(`${origin}/graph`, { headers: { 'User-Agent': 'Twitterbot/1.0' } });
+  const head = (await response.text()).split('</head>')[0];
+  const tags = [...head.matchAll(/<meta name="twitter:([^"]+)" content="([^"]+)"/g)];
+  const values = name => tags.filter(tag => tag[1] === name).map(tag => tag[2]);
+  assert.deepEqual(values('card'), ['player']);
+  assert.deepEqual(values('player'), ['https://eip.tools/embed/graph']);
+  assert.deepEqual(values('player:width'), ['800']);
+  assert.deepEqual(values('player:height'), ['450']);
+  assert.deepEqual(values('image'), ['https://eip.tools/og/graph.png']);
+  assert.deepEqual(values('player:stream'), []);
+
+  const player = await fetch(`${origin}/embed/graph`);
+  assert.equal(player.status, 200);
+  assert.equal(player.headers.get('x-frame-options'), null);
+  const policy = player.headers.get('content-security-policy');
+  assert.match(policy, /frame-ancestors [^;]*https:\/\/x\.com\b/);
+  assert.match(policy, /frame-ancestors [^;]*https:\/\/twitter\.com\b/);
+  assert.match(await player.text(), /<meta name="robots" content="noindex/);
+});

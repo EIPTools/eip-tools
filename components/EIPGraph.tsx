@@ -5,6 +5,7 @@ import ForceGraph3D from "react-force-graph-3d";
 import {
   Box,
   VStack,
+  Stack,
   Text,
   Heading,
   Flex,
@@ -33,10 +34,12 @@ import { inter } from "@/app/fonts";
 
 const EIPGraph = ({
   isEmbedded = false,
+  isPlayer = false,
   height,
   width,
 }: {
   isEmbedded?: boolean;
+  isPlayer?: boolean;
   height?: number;
   width?: number;
 }) => {
@@ -179,33 +182,25 @@ const EIPGraph = ({
     }
   }, []);
 
-  const getNodeTextSize = useCallback(
-    (node: GraphNode) => {
-      // Count total connections for the node
-      const connections = graphData.links.filter(
-        (link) => link.source === node.id || link.target === node.id
-      ).length;
-
-      // Base size for nodes with minimal connections
-      const baseSize = 10;
-      // Increase size based on connections, but cap it
-      const maxSize = 30;
-      const size = Math.min(baseSize + connections * 0.5, maxSize);
-
-      return size;
-    },
-    [graphData.links]
-  );
+  // ForceGraph replaces link IDs with node objects. Count once before simulation.
+  const connections = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const { source, target } of eipGraphData.links) {
+      counts.set(source, (counts.get(source) ?? 0) + 1);
+      counts.set(target, (counts.get(target) ?? 0) + 1);
+    }
+    return (node: GraphNode) => counts.get(node.id) ?? 0;
+  }, []);
 
   const createNodeObject = useCallback(
     (node: GraphNode) => {
       const group = new THREE.Group();
 
       // Adjust sizes for embedded view
-      const scale = isEmbedded ? 0.5 : 1; // Scale down nodes when embedded
+      const scale = isEmbedded && !isPlayer ? 0.5 : 1; // Scale down nodes when embedded
 
       // Create sphere with adjusted size
-      const geometry = new THREE.SphereGeometry(8 * scale);
+      const geometry = new THREE.SphereGeometry(8 * scale, isPlayer ? 8 : 32, isPlayer ? 6 : 16);
       const material = new THREE.MeshLambertMaterial({
         color: getNodeColor(node),
         transparent: true,
@@ -217,7 +212,7 @@ const EIPGraph = ({
       // Create text sprite with adjusted size
       const sprite = new SpriteText(`${node.eipNo}`);
       sprite.color = "white";
-      const textSize = getNodeTextSize(node) * (isEmbedded ? 0.5 : 1);
+      const textSize = Math.min(10 + connections(node) * 0.5, 30) * scale;
       sprite.textHeight = textSize;
       sprite.fontWeight = "bold";
       sprite.fontFace = inter.style.fontFamily;
@@ -229,7 +224,7 @@ const EIPGraph = ({
 
       return group;
     },
-    [getNodeColor, getNodeTextSize, isEmbedded]
+    [getNodeColor, connections, isEmbedded, isPlayer]
   );
 
   const filterSuggestions = (query: string): GraphNode[] => {
@@ -252,6 +247,15 @@ const EIPGraph = ({
     return results.slice(0, 10); // Limit to 10 suggestions
   };
 
+  const selectSuggestion = (index: number) => {
+    const node = searchSuggestions[index] ?? searchSuggestions[0];
+    if (!node) return;
+    focusNode(node);
+    setSearchInput("");
+    setSearchSuggestions([]);
+    setHideSuggestions(true);
+  };
+
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "ArrowDown") {
       setSearchSelectedIndex((prevIndex) => {
@@ -267,15 +271,7 @@ const EIPGraph = ({
         return newIndex;
       });
     } else if (e.key === "Enter") {
-      if (
-        searchSelectedIndex >= 0 &&
-        searchSelectedIndex < searchSuggestions.length
-      ) {
-        focusNode(searchSuggestions[searchSelectedIndex]);
-        setSearchInput("");
-        setSearchSuggestions([]);
-        setHideSuggestions(true);
-      }
+      selectSuggestion(searchSelectedIndex);
     }
   };
 
@@ -355,8 +351,8 @@ const EIPGraph = ({
       </Card>
 
       {/* Search Box */}
-      <Box position="absolute" top={4} left={4} zIndex={10} ref={searchRef}>
-        <InputGroup w={{ base: "18rem", md: "24rem" }}>
+      <Box position="absolute" top={4} left={4} zIndex={11} ref={searchRef}>
+        <InputGroup w={{ base: "18rem", md: "24rem" }} maxW="calc(100vw - 2rem)">
           <Input
             borderRadius={searchOuterRadius}
             placeholder="Search EIP/ERC number or title"
@@ -385,6 +381,7 @@ const EIPGraph = ({
               variant="primary"
               borderRadius={searchInnerRadius}
               aria-label="Search graph"
+              onClick={() => selectSuggestion(searchSelectedIndex)}
             >
               <SearchIcon />
             </Button>
@@ -401,7 +398,7 @@ const EIPGraph = ({
             zIndex={9999}
             position="absolute"
             width="100%"
-            maxHeight="20rem"
+            maxHeight="min(20rem, calc(100vh - 4.5rem))"
             overflowY="auto"
             sx={{
               "::-webkit-scrollbar": {
@@ -429,12 +426,7 @@ const EIPGraph = ({
                 borderBottom="1px solid"
                 borderColor="border.subtle"
                 _last={{ borderBottom: 0 }}
-                onClick={() => {
-                  focusNode(node);
-                  setSearchInput("");
-                  setSearchSuggestions([]);
-                  setHideSuggestions(true);
-                }}
+                onClick={() => selectSuggestion(index)}
               >
                 <HStack>
                   <Text>
@@ -488,7 +480,7 @@ const EIPGraph = ({
       )}
 
       {/* Zoom Controls */}
-      <VStack position="absolute" bottom={4} right={4} zIndex={10} spacing={2}>
+      <Stack position="absolute" bottom={4} right={4} zIndex={10} spacing={2} direction={isPlayer ? "row" : "column"}>
         {showResetZoom ? (
           <Button
             leftIcon={<RepeatIcon />}
@@ -529,7 +521,7 @@ const EIPGraph = ({
             </Button>
           </>
         )}
-      </VStack>
+      </Stack>
 
       <ForceGraph3D
         ref={graphRef}
@@ -541,9 +533,10 @@ const EIPGraph = ({
         }
         nodeThreeObject={createNodeObject}
         linkColor={(link) => (highlightLinks.has(link) ? "#60A5FA" : "rgba(255,255,255,0.35)")}
-        linkWidth={(link) => (highlightLinks.has(link) ? 3 : 1)}
+        showNavInfo={!isPlayer}
+        linkWidth={isPlayer ? 0 : (link) => (highlightLinks.has(link) ? 3 : 1)}
         onNodeClick={handleNodeClick}
-        linkDirectionalParticles={2}
+        linkDirectionalParticles={isPlayer ? 0 : 2}
         linkDirectionalParticleWidth={2}
         height={isEmbedded ? height : undefined}
         width={isEmbedded ? width : undefined}
@@ -556,7 +549,7 @@ const EIPGraph = ({
         // Quality of node geometries (higher is better but slower)
         nodeResolution={32}
         // Initial simulation iterations before rendering
-        warmupTicks={100}
+        warmupTicks={isPlayer ? 30 : 100}
         // Maximum simulation iterations after user interaction
         cooldownTicks={1000}
         onEngineTick={() => {
@@ -569,16 +562,7 @@ const EIPGraph = ({
           fg.d3Force("collision")?.distance(10);
           // Dynamically adjust link distances based on node connections
           fg.d3Force("link")?.distance((link: any) => {
-            // Count connections for source node
-            const sourceConnections = graphData.links.filter(
-              (l) => l.source === link.source || l.target === link.source
-            ).length;
-            // Count connections for target node
-            const targetConnections = graphData.links.filter(
-              (l) => l.source === link.target || l.target === link.target
-            ).length;
-            // Increase distance for nodes with more connections
-            return 10 + Math.max(sourceConnections, targetConnections) * 2;
+            return 10 + Math.max(connections(link.source), connections(link.target)) * 2;
           });
         }}
       />
