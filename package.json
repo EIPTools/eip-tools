@@ -18,7 +18,6 @@
     "test:search": "node --import tsx --test scripts/proposalSearch.test.ts scripts/searchSnippet.test.ts"
   },
   "dependencies": {
-    "@chakra-ui/cli": "^3.8.1",
     "@chakra-ui/icons": "^2.2.4",
     "@chakra-ui/next-js": "^2.4.2",
     "@chakra-ui/react": "^2.10.6",
@@ -31,26 +30,21 @@
     "@neynar/nodejs-sdk": "^3.177.0",
     "@types/three": "^0.171.0",
     "axios": "^1.22.0",
-    "chakra-ui-markdown-renderer": "^4.1.0",
     "date-fns": "^3.6.0",
     "framer-motion": "^11.18.2",
-    "fs": "0.0.1-security",
-    "katex": "^0.16.22",
+    "katex": "^0.19.1",
     "mongoose": "^9.13.6",
     "next": "15.5.31",
     "nextjs-toploader": "^1.6.12",
     "nprogress": "^0.2.0",
-    "openai": "^4.86.1",
-    "path": "^0.12.7",
+    "openai": "^6.49.0",
     "react": "^19.3.1",
     "react-copy-to-clipboard": "^5.1.1",
     "react-dom": "^19.3.1",
-    "react-force-graph": "^1.47.3",
-    "react-force-graph-2d": "^1.27.0",
     "react-force-graph-3d": "^1.26.0",
     "react-icons": "^5.5.0",
     "react-markdown": "^9.1.0",
-    "react-syntax-highlighter": "^15.6.1",
+    "react-syntax-highlighter": "^16.1.2",
     "rehype-katex": "^7.0.1",
     "rehype-raw": "^7.0.0",
     "rehype-sanitize": "^6.0.0",
@@ -59,11 +53,10 @@
     "remark-parse": "^11.0.0",
     "three": "^0.172.0",
     "three-spritetext": "^1.9.4",
-    "toaster": "^0.1.2",
     "typewriter-effect": "^2.22.0",
     "unified": "^11.0.5",
     "usehooks-ts": "^3.1.1",
-    "zod": "^3.24.2"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
@@ -77,11 +70,17 @@
     "@types/react-syntax-highlighter": "^15.5.13",
     "@typescript-eslint/parser": "8.76.0",
     "dotenv": "^16.4.7",
-    "eslint": "^8.57.1",
+    "eslint": "^9.39.5",
     "eslint-config-next": "15.5.31",
-    "ts-node": "^10.9.2",
     "tsx": "^4.19.3",
     "typescript": "^5.8.2"
   },
-  "packageManager": "pnpm@9.12.0+sha512.4abf725084d7bcbafbd728bfc7bee61f2f791f977fd87542b3579dcb23504d170d46337945e4c66485cd12d588a0c0e570ed9c477e7ccdd8507cf05f3f92eaca"
+  "packageManager": "pnpm@9.12.0+sha512.4abf725084d7bcbafbd728bfc7bee61f2f791f977fd87542b3579dcb23504d170d46337945e4c66485cd12d588a0c0e570ed9c477e7ccdd8507cf05f3f92eaca",
+  "pnpm": {
+    "overrides": {
+      "next@15.5.31>postcss": "^8.5.23",
+      "rehype-katex>katex": "$katex",
+      "micromark-extension-math>katex": "$katex"
+    }
+  }
 }
