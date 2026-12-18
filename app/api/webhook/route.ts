@@ -132,11 +132,8 @@ export async function POST(req: Request) {
         const reply = await neynarClient.publishCast({
           signerUuid: process.env.NEYNAR_SIGNER_UUID,
           text: replyText,
-          embeds: [
-            {
-              url: urls[0],
-            },
-          ],
+          // Neynar v3 types require both cast ID spellings even for URL-only embeds.
+          embeds: [{ url: urls[0] }] as Parameters<typeof neynarClient.publishCast>[0]["embeds"],
           parent: originalCastHash,
         });
 
