@@ -10979,7 +10979,7 @@
     {
       "id": "eip-8499",
       "eipNo": "8499",
-      "title": "Hash-Based Key Derivation from BIP-39",
+      "title": "Post-Quantum Key Paths for Ethereum Wallets",
       "status": "Draft",
       "isERC": true
     },
@@ -21343,6 +21343,14 @@
     {
       "source": "eip-8483",
       "target": "eip-7732"
+    },
+    {
+      "source": "eip-8483",
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-8483",
+      "target": "eip-7997"
     },
     {
       "source": "eip-8484",
