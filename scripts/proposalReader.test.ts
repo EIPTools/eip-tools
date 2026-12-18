@@ -6,7 +6,7 @@ test("reader rejects unknown and malformed identifiers without upstream IO", () 
   assert.equal(typeof content.requireProposalReader, "function", "reader identity guard missing");
   for (const kind of ["eip", "rip", "caip"] as const) {
     for (const id of ["999999999999", "nope", "constructor", "2junk", "1234567890123"]) {
-      assert.throws(() => content.requireProposalReader(kind, id), { message: "NEXT_NOT_FOUND" });
+      assert.throws(() => content.requireProposalReader(kind, id), { digest: "NEXT_HTTP_ERROR_FALLBACK;404" });
     }
   }
 });

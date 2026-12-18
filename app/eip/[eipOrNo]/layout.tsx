@@ -8,10 +8,11 @@ import {
 } from "@/utils";
 
 export async function generateMetadata({
-  params: { eipOrNo },
+  params,
 }: {
-  params: { eipOrNo: string };
+  params: Promise<{ eipOrNo: string }>;
 }) {
+  const { eipOrNo } = await params;
   const { number: eipNo, proposal: validEIPData } = requireProposalReader("eip", eipOrNo);
 
   const content = await getProposalContent("eip", eipNo).catch(() => null);
@@ -55,7 +56,7 @@ export async function generateMetadata({
   };
 }
 
-export default function EIPLayout({ children, params }: { children: React.ReactNode; params: { eipOrNo: string } }) {
-  requireProposalReader("eip", params.eipOrNo);
+export default async function EIPLayout({ children, params }: { children: React.ReactNode; params: Promise<{ eipOrNo: string }> }) {
+  requireProposalReader("eip", (await params).eipOrNo);
   return <Layout>{children}</Layout>;
 }

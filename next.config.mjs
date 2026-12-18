@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: false,
-  optimizeFonts: true,
+  // Keep proposal metadata in the head and resolve notFound before streaming.
+  htmlLimitedBots: /.*/,
   async headers() {
     return [
       {
@@ -15,15 +16,13 @@ const nextConfig = {
       },
     ];
   },
-  experimental: {
-    outputFileTracingIncludes: {
-      "/*": [
-        "./submodules/EIPs/EIPS/*.md",
-        "./submodules/ERCs/ERCS/*.md",
-        "./submodules/RIPs/RIPS/*.md",
-        "./submodules/CAIPs/CAIPs/*.md",
-      ],
-    },
+  outputFileTracingIncludes: {
+    "/*": [
+      "./submodules/EIPs/EIPS/*.md",
+      "./submodules/ERCs/ERCS/*.md",
+      "./submodules/RIPs/RIPS/*.md",
+      "./submodules/CAIPs/CAIPs/*.md",
+    ],
   },
 };
 

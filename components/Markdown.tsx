@@ -251,7 +251,7 @@ function withSanitizedTargets(components: Components): Components {
       const id = typeof properties?.id === "string" ? properties.id : undefined;
       const name = typeof properties?.name === "string" ? properties.name : undefined;
       const aliasId = props.node?.targetAliasId;
-      const rendered = (Renderer as (props: GetCoreProps) => ReactElement | null)(props);
+      const rendered = (Renderer as (props: GetCoreProps) => ReactElement<{ id?: string; name?: string; targetAliasId?: string }> | null)(props);
       if (!id && !name && !aliasId) return rendered;
       if (!rendered) return <><span id={id} />{aliasId && <span id={aliasId} />}</>;
       if (/^h[1-6]$/.test(tag)) {

@@ -3,8 +3,8 @@ import { getProposalContent, getIndexedProposal } from "@/utils/proposalContent.
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-export async function GET(_request: Request, { params }: { params: { kind: string; number: string } }) {
-  const { kind, number } = params;
+export async function GET(_request: Request, { params }: { params: Promise<{ kind: string; number: string }> }) {
+  const { kind, number } = await params;
   if (!["eip", "rip", "caip"].includes(kind) || !/^\d{1,12}$/.test(number)) {
     return Response.json({ error: "Invalid proposal" }, { status: 400 });
   }
