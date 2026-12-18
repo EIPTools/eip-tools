@@ -11348,6 +11348,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8565",
+      "eipNo": "8565",
+      "title": "VOUCH Instruction for ecRecover",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -22100,6 +22107,14 @@
     {
       "source": "eip-8562",
       "target": "eip-8141"
+    },
+    {
+      "source": "eip-8565",
+      "target": "eip-1153"
+    },
+    {
+      "source": "eip-8565",
+      "target": "eip-8151"
     },
     {
       "source": "eip-8801",
