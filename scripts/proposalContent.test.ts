@@ -284,10 +284,37 @@ for (const fixture of obsoleteFixtures) {
   });
 }
 
-test("checked-in index excludes the 12 verified obsolete IDs and retains their current proposals", () => {
+test("checked-in index retires obsolete PR identities and retains the current files", () => {
   for (const fixture of obsoleteFixtures) {
-    assert.equal(validEIPs[fixture.old], undefined, `obsolete ${fixture.old} still indexed`);
-    assert.equal(validEIPs[fixture.new].title, (fixture.existing as unknown as ValidEIPs)[fixture.new].title);
+    // A different proposal may reuse a number. Titles can change after a rename.
+    const reused = validEIPs[fixture.old];
+    if (reused) {
+      assert.notDeepEqual([githubSource(reused.markdownPath).repo, reused.prNo], [fixture.repo, fixture.pr]);
+    }
+    const current = validEIPs[fixture.new];
+    const expected = (fixture.existing as unknown as ValidEIPs)[fixture.new];
+    assert.equal(githubSource(current.markdownPath).file, githubSource(expected.markdownPath).file);
+    assert.equal(githubSource(current.markdownPath).repo, fixture.repo);
+    if (current.prNo) assert.equal(current.prNo, fixture.pr);
+  }
+});
+
+test("refreshing ERC-8162 leaves the unrelated EIP-8401 and EIP-8402 drafts intact", async () => {
+  const fixture = obsoleteFixtures.find(f => f.repo === "ERCs" && f.pr === 1545)!;
+  const existing = { "8162": validEIPs["8162"], "8401": validEIPs["8401"], "8402": validEIPs["8402"] };
+  const removed = new Set<string>();
+  const result = await generator.fetchDataFromPRs({
+    orgName: "ethereum", repo: "ERCs", folderName: "ERCS", filePrefix: "erc", isERC: true,
+  }, {
+    existing, open: async () => [], pr: async () => ({ prData: fixture.prData }),
+    files: async () => fixture.files, markdown: async () => fixture.markdown,
+    onRemove: key => removed.add(key),
+  });
+  assert.ok(result["8162"]);
+  const refreshed = indexer.mergeIndexData(existing, result, removed);
+  for (const number of ["8401", "8402"]) {
+    assert.equal(refreshed[number].prNo, 12248);
+    assert.equal(githubSource(refreshed[number].markdownPath).file, `EIPS/eip-${number}.md`);
   }
 });
 

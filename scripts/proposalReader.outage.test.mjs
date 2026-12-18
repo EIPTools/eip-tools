@@ -22,7 +22,7 @@ test('known proposals keep bundled recovery or retry, never a 404 during a total
   const api = await fetch(`${origin}/api/proposals/eip/8287`);
   assert.equal(api.status, 503);
   assert.equal(api.headers.get('cache-control'), 'no-store');
-  assert.equal((await fetch(`${origin}/eip/8401`)).status, 404);
+  assert.equal((await fetch(`${origin}/eip/999999999999`)).status, 404);
   const browser = await chromium.launch();
   try {
     const page = await browser.newPage();

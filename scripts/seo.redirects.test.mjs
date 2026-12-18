@@ -6,6 +6,7 @@ const origin = process.env.SEO_TEST_ORIGIN || 'http://127.0.0.1:4317';
 
 test('HTTP filename and padded aliases redirect once with query intact to canonical HTML', async () => {
   for (const [alias, canonical] of [
+    ['/eip/eip-8401.md', '/eip/8401'],
     ['/eip/eip-4200.md', '/eip/4200'],
     ['/eip/eip-4200', '/eip/4200'],
     ['/eip/erc-20.md', '/eip/20'],
