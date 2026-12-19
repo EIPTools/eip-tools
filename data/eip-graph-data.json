@@ -4343,7 +4343,7 @@
     {
       "id": "eip-6493",
       "eipNo": "6493",
-      "title": "SSZ transaction signature scheme",
+      "title": "SSZ signature scheme",
       "status": "Draft",
       "isERC": false
     },
@@ -4434,7 +4434,7 @@
     {
       "id": "eip-8526",
       "eipNo": "8526",
-      "title": "SSZ Keccak Merkleization",
+      "title": "SSZ SHAKE256/320 Merkleization",
       "status": "Draft",
       "isERC": false
     },
@@ -10510,7 +10510,7 @@
     {
       "id": "eip-8429",
       "eipNo": "8429",
-      "title": "Escalating gas for repeated calls",
+      "title": "Escalating Gas for Repeated Calls",
       "status": "Draft",
       "isERC": false
     },
@@ -11322,7 +11322,7 @@
     {
       "id": "eip-8560",
       "eipNo": "8560",
-      "title": "Limit Attester Slashing Size",
+      "title": "Temporarily Disable Attester Slashings",
       "status": "Draft",
       "isERC": false
     },
@@ -11353,6 +11353,20 @@
       "title": "VOUCH Instruction for ecRecover",
       "status": "Draft",
       "isERC": false
+    },
+    {
+      "id": "eip-8568",
+      "eipNo": "8568",
+      "title": "Swarm Entropy Framework",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8569",
+      "eipNo": "8569",
+      "title": "Threshold Quorum Verifiers",
+      "status": "Draft",
+      "isERC": true
     },
     {
       "id": "eip-8801",
@@ -20582,7 +20596,7 @@
     },
     {
       "source": "eip-8429",
-      "target": "eip-20"
+      "target": "eip-150"
     },
     {
       "source": "eip-8429",
@@ -20594,11 +20608,23 @@
     },
     {
       "source": "eip-8429",
+      "target": "eip-3529"
+    },
+    {
+      "source": "eip-8429",
       "target": "eip-4788"
     },
     {
       "source": "eip-8429",
       "target": "eip-7002"
+    },
+    {
+      "source": "eip-8429",
+      "target": "eip-7251"
+    },
+    {
+      "source": "eip-8429",
+      "target": "eip-7928"
     },
     {
       "source": "eip-8430",
@@ -22123,6 +22149,22 @@
     {
       "source": "eip-8565",
       "target": "eip-8151"
+    },
+    {
+      "source": "eip-8568",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8568",
+      "target": "eip-8447"
+    },
+    {
+      "source": "eip-8569",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8569",
+      "target": "eip-1271"
     },
     {
       "source": "eip-8801",
