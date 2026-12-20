@@ -24,9 +24,10 @@ export class EIPGraphErrorBoundary extends Component<
 
     return (
       <VStack
-        justify="center"
+        justify="safe center"
         align="center"
-        minH={this.props.isEmbedded ? "100%" : "100vh"}
+        h="100%"
+        overflowY="auto"
         bg="bg.subtle"
         color="text.primary"
         spacing={4}

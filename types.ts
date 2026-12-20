@@ -8,6 +8,7 @@ export interface ValidEIPs {
     prHeadSha?: string;
     markdownPath: string;
     requires?: string[];
+    created?: string;
     timestamp?: string;
   };
 }

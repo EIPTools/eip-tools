@@ -1,10 +1,9 @@
 "use client";
 
-import React, { useState, useCallback, useRef, useEffect, useMemo } from "react";
+import React, { useState, useCallback, useRef, useEffect, useLayoutEffect, useMemo } from "react";
 import ForceGraph3D from "react-force-graph-3d";
 import {
   Box,
-  VStack,
   Stack,
   Text,
   Heading,
@@ -22,6 +21,9 @@ import {
   ListItem,
   Spacer,
   Badge,
+  Popover,
+  PopoverTrigger,
+  PopoverContent,
 } from "@chakra-ui/react";
 import { AddIcon, MinusIcon, SearchIcon, RepeatIcon } from "@chakra-ui/icons";
 import { ForceGraphMethods } from "react-force-graph-3d";
@@ -30,7 +32,12 @@ import * as THREE from "three";
 import { GraphNode } from "@/types";
 import { eipGraphData } from "@/data/eipGraphData";
 import { EIPStatus, STATUS_COLORS } from "@/utils";
+import type { TrackballControls } from "three/examples/jsm/controls/TrackballControls.js";
+import { PlaybackView, zoomAroundTarget, type HistoryLink } from "@/utils/graphPlayback";
+import { GraphHistory, HistoryScene } from "./GraphHistory";
 import { inter } from "@/app/fonts";
+
+const linkColor = () => "rgba(255,255,255,0.35)";
 
 const EIPGraph = ({
   isEmbedded = false,
@@ -48,13 +55,16 @@ const EIPGraph = ({
   const graphData = useMemo(
     () => ({
       nodes: eipGraphData.nodes.map((node) => ({ ...node })),
-      links: eipGraphData.links.map((link) => ({ ...link })),
+      links: eipGraphData.links.map((link, index) => ({ ...link, index })),
     }),
     []
   );
 
+  const scene = useMemo<HistoryScene>(() => ({ nodes: new Map(), links: [], view: new PlaybackView() }), []);
+  const [active, setActive] = useState(false);
+  const [ready, setReady] = useState(false);
   const [highlightNodes, setHighlightNodes] = useState(new Set());
-  const [highlightLinks, setHighlightLinks] = useState(new Set());
+
   const [hoverNode, setHoverNode] = useState<GraphNode | null>(null);
   const graphRef = useRef<ForceGraphMethods<GraphNode, any> | undefined>(undefined);
   const [searchInput, setSearchInput] = useState("");
@@ -67,6 +77,30 @@ const EIPGraph = ({
   const searchSuggestionsListRef = useRef<HTMLUListElement>(null);
 
   const [showResetZoom, setShowResetZoom] = useState(false);
+
+  useLayoutEffect(() => {
+    const graph = graphRef.current;
+    if (isEmbedded || !graph) return;
+
+    // ForceGraph defers its camera and drawing-buffer resize to a timer.
+    // Yield the render loop so expensive frames cannot starve that update.
+    graph.pauseAnimation();
+    const resume = window.setTimeout(() => graph.resumeAnimation(), 1);
+    return () => window.clearTimeout(resume);
+  }, [height, width, isEmbedded]);
+
+  const handlePlayback = useCallback((playing: boolean) => {
+    // ForceGraph applies particle count changes asynchronously. Hide existing
+    // particle groups immediately so they cannot trace still-hidden links.
+    for (const link of graphData.links) {
+      if ("__photonsObj" in link && link.__photonsObj instanceof THREE.Object3D) {
+        link.__photonsObj.visible = !playing;
+      }
+    }
+    setActive(playing);
+    setSearchSuggestions([]);
+    setHideSuggestions(true);
+  }, [graphData]);
 
   const tooltipBg = "bg.subtle";
   const textColor = "text.secondary";
@@ -83,25 +117,6 @@ const EIPGraph = ({
       openLink();
     }
   }, []);
-
-  // const handleNodeHover = useCallback(
-  //   (node: GraphNode | null) => {
-  //     // setHighlightNodes(new Set(node ? [node] : []));
-  //     // setHighlightLinks(
-  //     //   new Set(
-  //     //     node
-  //     //       ? graphData.links.filter(
-  //     //           (link) => link.source === node.id || link.target === node.id
-  //     //         )
-  //     //       : []
-  //     //   )
-  //     // );
-  //     setHoverNode(node);
-  //   },
-  //   [
-  //     // graphData.links
-  //   ]
-  // );
 
   const getNodeColor = useCallback(
     (node: GraphNode) => {
@@ -136,51 +151,10 @@ const EIPGraph = ({
     Stagnant: STATUS_COLORS.Stagnant,
   };
 
-  const handleZoomIn = useCallback(() => {
-    if (graphRef.current) {
-      const camera = graphRef.current.camera();
-      const distance = 0.5; // zoom in by scaling to 50% of current distance
-
-      // Get current position vector
-      const currentPos = new THREE.Vector3(
-        camera.position.x,
-        camera.position.y,
-        camera.position.z
-      );
-
-      // Scale the position vector relative to origin (0,0,0)
-      currentPos.multiplyScalar(distance);
-
-      graphRef.current.cameraPosition({
-        x: currentPos.x,
-        y: currentPos.y,
-        z: currentPos.z,
-      });
-    }
-  }, []);
-
-  const handleZoomOut = useCallback(() => {
-    if (graphRef.current) {
-      const camera = graphRef.current.camera();
-      const distance = 2; // zoom out by scaling to 200% of current distance
-
-      // Get current position vector
-      const currentPos = new THREE.Vector3(
-        camera.position.x,
-        camera.position.y,
-        camera.position.z
-      );
-
-      // Scale the position vector relative to origin (0,0,0)
-      currentPos.multiplyScalar(distance);
-
-      graphRef.current.cameraPosition({
-        x: currentPos.x,
-        y: currentPos.y,
-        z: currentPos.z,
-      });
-    }
-  }, []);
+  const zoomBy = (factor: number) => {
+    const graph = graphRef.current;
+    if (graph) zoomAroundTarget(graph.camera(), (graph.controls() as TrackballControls).target, factor);
+  };
 
   // ForceGraph replaces link IDs with node objects. Count once before simulation.
   const connections = useMemo(() => {
@@ -222,9 +196,10 @@ const EIPGraph = ({
       sprite.position.set(0, 0, 0);
       group.add(sprite);
 
+      if (!isEmbedded) scene.nodes.set(node.id, group);
       return group;
     },
-    [getNodeColor, connections, isEmbedded, isPlayer]
+    [getNodeColor, connections, isEmbedded, isPlayer, scene]
   );
 
   const filterSuggestions = (query: string): GraphNode[] => {
@@ -233,8 +208,9 @@ const EIPGraph = ({
     const lowerQuery = query.toLowerCase();
     let results = graphData.nodes.filter(
       (node) =>
-        node.eipNo.toString().includes(lowerQuery) ||
-        node.title.toLowerCase().includes(lowerQuery)
+        (!active || scene.nodes.get(node.id)?.visible) &&
+        (node.eipNo.toString().includes(lowerQuery) ||
+          node.title.toLowerCase().includes(lowerQuery))
     );
 
     // Prioritize exact number matches
@@ -291,23 +267,13 @@ const EIPGraph = ({
 
     const _node = node as unknown as { x: number; y: number; z: number };
 
-    const distance = 200;
-
+    const duration = 2000;
+    const position = new THREE.Vector3(_node.x * 1.5, _node.y * 1.5, _node.z + 200);
+    const target = new THREE.Vector3(_node.x, _node.y, _node.z);
     setShowResetZoom(true);
-    graphRef.current.cameraPosition(
-      {
-        x: _node.x * 1.5,
-        y: _node.y * 1.5,
-        z: _node.z + distance,
-      },
-      {
-        x: _node.x,
-        y: _node.y,
-        z: _node.z,
-      },
-      2000
-    );
-  }, []);
+    graphRef.current.cameraPosition(position, target, duration);
+    scene.view.focus(position, target, performance.now() + duration);
+  }, [scene]);
 
   useEffect(() => {
     setSearchSelectedIndex(-1); // Reset selected index when search suggestions change
@@ -317,45 +283,64 @@ const EIPGraph = ({
   const searchInset = "4px";
   const searchInnerRadius = `calc(${searchOuterRadius} - ${searchInset})`;
 
+  const compact = !isEmbedded && ((width ?? 0) < 640 || (height ?? 0) < 360);
+  const showNavInfo = !isPlayer && (isEmbedded || (!compact && (width ?? 0) >= 1100));
+  const zoomVariant = isEmbedded ? "secondary" : "dark";
+  const resetZoom = () => {
+    setShowResetZoom(false);
+    graphRef.current?.zoomToFit(1000);
+  };
+  const legend = (
+    <Box display="grid" gridTemplateColumns={compact ? "repeat(2, auto)" : "auto"} gap={1} columnGap={3}>
+      {Object.entries(statusColors).map(([status, color]) => (
+        <Flex key={status} align="center" gap={2}>
+          <Circle size="12px" bg={color} />
+          <Text fontSize="xs" fontWeight="bold">{status}</Text>
+        </Flex>
+      ))}
+    </Box>
+  );
+
   return (
     <Box
-      position={isEmbedded ? "relative" : "relative"}
-      h={isEmbedded ? "100%" : "100vh"}
+      position="relative"
+      h="100%"
+      // Disposing node drag controls resets the canvas to touch-action: auto.
+      // Keep trackball gestures on the canvas while node dragging is disabled.
+      sx={active ? { "& canvas": { touchAction: "none !important" } } : undefined}
     >
-      {/* Status Legend */}
-      <Card
-        position="absolute"
-        top={4}
-        right={4}
-        zIndex={10}
-        size="sm"
-        bg={tooltipBg}
-        boxShadow="md"
-        display={isEmbedded ? "none" : "block"}
-      >
-        <CardBody>
-          <Text fontWeight="semibold" mb={2} fontSize="sm">
-            Status
-          </Text>
-          <VStack align="stretch" spacing={1}>
-            {Object.entries(statusColors).map(([status, color]) => (
-              <Flex key={status} align="center" gap={2}>
-                <Circle size="12px" bg={color} />
-                <Text fontSize="xs" fontWeight={"bold"}>
-                  {status}
-                </Text>
-              </Flex>
-            ))}
-          </VStack>
-        </CardBody>
-      </Card>
+      {!isEmbedded && (
+        <Box position="absolute" top={compact ? 2 : 4} right={compact ? 2 : 4} zIndex={12}>
+          {compact ? (
+            <Popover placement="bottom-end" isLazy>
+              <PopoverTrigger>
+                <Button size="sm" h="40px" variant="outline" bg={tooltipBg}>Status</Button>
+              </PopoverTrigger>
+              <PopoverContent w="fit-content" p={3} bg={tooltipBg}>
+                {legend}
+              </PopoverContent>
+            </Popover>
+          ) : (
+            <Card size="sm" bg={tooltipBg} boxShadow="md">
+              <CardBody>
+                <Text fontWeight="semibold" mb={2} fontSize="sm">Status</Text>
+                {legend}
+              </CardBody>
+            </Card>
+          )}
+        </Box>
+      )}
 
       {/* Search Box */}
-      <Box position="absolute" top={4} left={4} zIndex={11} ref={searchRef}>
-        <InputGroup w={{ base: "18rem", md: "24rem" }} maxW="calc(100vw - 2rem)">
+      <Box position="absolute" top={compact ? 2 : 4} left={compact ? 2 : 4} zIndex={11} ref={searchRef}>
+        <InputGroup
+          w={{ base: isEmbedded ? "18rem" : "24rem", md: "24rem" }}
+          maxW={compact ? "calc(100vw - 6rem)" : "calc(100vw - 2rem)"}
+        >
           <Input
             borderRadius={searchOuterRadius}
-            placeholder="Search EIP/ERC number or title"
+            aria-label="Search EIP/ERC number or title"
+            placeholder={compact ? "Search EIP/ERC" : "Search EIP/ERC number or title"}
             bg="bg.subtle"
             value={searchInput}
             onChange={(e) => {
@@ -364,7 +349,10 @@ const EIPGraph = ({
               setHideSuggestions(false);
             }}
             onKeyDown={handleKeyDown}
-            onFocus={() => setHideSuggestions(false)}
+            onFocus={() => {
+              setSearchSuggestions(filterSuggestions(searchInput));
+              setHideSuggestions(false);
+            }}
           />
           <InputRightElement
             h="100%"
@@ -398,7 +386,8 @@ const EIPGraph = ({
             zIndex={9999}
             position="absolute"
             width="100%"
-            maxHeight="min(20rem, calc(100vh - 4.5rem))"
+            maxHeight={isEmbedded ? "min(20rem, calc(100vh - 4.5rem))" : `min(20rem, ${(height ?? 0) - 72}px)`}
+            overscrollBehavior="contain"
             overflowY="auto"
             sx={{
               "::-webkit-scrollbar": {
@@ -479,49 +468,38 @@ const EIPGraph = ({
         </Card>
       )}
 
-      {/* Zoom Controls */}
-      <Stack position="absolute" bottom={4} right={4} zIndex={10} spacing={2} direction={isPlayer ? "row" : "column"}>
-        {showResetZoom ? (
-          <Button
-            leftIcon={<RepeatIcon />}
-            onClick={() => {
-              setShowResetZoom(false);
-              graphRef.current?.zoomToFit(1000);
-            }}
-            size="sm"
-            colorScheme="gray"
-          >
-            Reset
-          </Button>
-        ) : (
-          <>
-            <IconButton
-              aria-label="Zoom in"
-              icon={<AddIcon />}
-              onClick={handleZoomIn}
-              size="sm"
-              colorScheme="gray"
-            />
-            <IconButton
-              aria-label="Zoom out"
-              icon={<MinusIcon />}
-              onClick={handleZoomOut}
-              size="sm"
-              colorScheme="gray"
-            />
+      <Flex
+        position="absolute"
+        bottom={compact ? 2 : showNavInfo && !isEmbedded ? 6 : 4}
+        mb={isEmbedded ? 0 : "env(safe-area-inset-bottom)"}
+        right={compact ? 2 : 4}
+        maxW="calc(100% - 1rem)"
+        zIndex={10}
+        align="end"
+        gap={2}
+      >
+        {!isEmbedded && ready && <GraphHistory graphRef={graphRef} scene={scene} onActive={handlePlayback} />}
+        <Stack spacing={2} direction={isPlayer ? "row" : "column"}>
+          {!showResetZoom && (
+            <>
+              <IconButton aria-label="Zoom in" icon={<AddIcon />} onClick={() => zoomBy(0.5)} size="sm" variant={zoomVariant} />
+              <IconButton aria-label="Zoom out" icon={<MinusIcon />} onClick={() => zoomBy(2)} size="sm" variant={zoomVariant} />
+            </>
+          )}
+          {compact ? (
+            <IconButton aria-label="Reset" title="Reset zoom" icon={<RepeatIcon />} size="sm" variant="dark" onClick={resetZoom} />
+          ) : (
             <Button
               leftIcon={<RepeatIcon />}
-              onClick={() => {
-                graphRef.current?.zoomToFit(1000);
-              }}
-              size="xs"
-              colorScheme="gray"
+              onClick={resetZoom}
+              size={isEmbedded && !showResetZoom ? "xs" : "sm"}
+              variant={zoomVariant}
             >
               Reset
             </Button>
-          </>
-        )}
-      </Stack>
+          )}
+        </Stack>
+      </Flex>
 
       <ForceGraph3D
         ref={graphRef}
@@ -532,14 +510,22 @@ const EIPGraph = ({
           `${node.isERC ? "ERC" : "EIP"}-${node.eipNo}: ${node.title}`
         }
         nodeThreeObject={createNodeObject}
-        linkColor={(link) => (highlightLinks.has(link) ? "#60A5FA" : "rgba(255,255,255,0.35)")}
-        showNavInfo={!isPlayer}
-        linkWidth={isPlayer ? 0 : (link) => (highlightLinks.has(link) ? 3 : 1)}
+        linkColor={linkColor}
+        // Keep the current material when ForceGraph refreshes particles.
+        linkMaterial={isEmbedded ? undefined : link => scene.links[link.index]?.material ?? null}
+        showNavInfo={showNavInfo}
+        // A new width accessor would recreate every link mesh on replay.
+        linkWidth={isPlayer ? 0 : 1}
         onNodeClick={handleNodeClick}
-        linkDirectionalParticles={isPlayer ? 0 : 2}
+        linkPositionUpdate={isEmbedded ? undefined : (object, _, link) => {
+          if ("index" in link && typeof link.index === "number") scene.links[link.index] = object as HistoryLink;
+          return active;
+        }}
+        enableNodeDrag={!active}
+        linkDirectionalParticles={isPlayer || active ? 0 : 2}
         linkDirectionalParticleWidth={2}
-        height={isEmbedded ? height : undefined}
-        width={isEmbedded ? width : undefined}
+        height={height}
+        width={width}
         // Use d3 force simulation engine
         forceEngine="d3"
         // Controls how quickly node velocities decay (0-1)
@@ -551,10 +537,12 @@ const EIPGraph = ({
         // Initial simulation iterations before rendering
         warmupTicks={isPlayer ? 30 : 100}
         // Maximum simulation iterations after user interaction
-        cooldownTicks={1000}
+        cooldownTicks={active ? 0 : 1000}
+        onEngineStop={() => { if (!isEmbedded && !ready) setReady(true); }}
         onEngineTick={() => {
           if (!graphRef.current) return;
           const fg = graphRef.current;
+          if (!isEmbedded && !ready) setReady(true);
 
           // Set repulsive force between nodes
           fg.d3Force("charge")?.strength(-150);

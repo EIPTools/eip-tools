@@ -1,6 +1,8 @@
 import * as fs from "fs";
 import * as path from "path";
 import { ValidEIPs, GraphData } from "@/types";
+import { convertMetadataToJson, extractMetadata } from "@/utils";
+import { creationDate } from "@/utils/graphHistory";
 import { validEIPs } from "@/data/validEIPs";
 
 import { fileURLToPath } from "url";
@@ -80,6 +82,25 @@ async function generateGraphData(validEIPs: ValidEIPs): Promise<void> {
       console.error(`\nError processing EIP-${eipNo}:`, error);
     }
   }
+
+  // PR timestamps record indexing, not authorship. Only use proposal front matter.
+  const dates: Record<string, string> = {};
+  for (const { id, eipNo, isERC } of graphData.nodes) {
+    const entry = validEIPs[eipNo];
+    let created = entry.created;
+    if (!entry.prNo) {
+      const prefix = isERC ? "ERCs/ERCS/erc" : "EIPs/EIPS/eip";
+      const file = path.resolve(__dirname, `../submodules/${prefix}-${eipNo}.md`);
+      const { metadata } = extractMetadata(fs.readFileSync(file, "utf8"));
+      created = convertMetadataToJson(metadata).created;
+    }
+    const date = creationDate(created);
+    if (date) dates[id] = date;
+  }
+  await fs.promises.writeFile(
+    path.resolve(__dirname, "../data/eip-graph-dates.json"),
+    JSON.stringify(dates, null, 2) + "\n"
+  );
 
   // Write the graph data to a JSON file
   const outputPath = path.resolve(__dirname, "../data/eip-graph-data.json");

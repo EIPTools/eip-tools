@@ -259,8 +259,8 @@ export async function fetchDataFromPRs({ orgName, repo, folderName, filePrefix, 
           // The default-branch submodule is never evidence of PR content.
           const markdown = await (loaders.markdown ?? readRemoteMarkdown)(source.markdownPath);
           if (!isProposalMarkdown(markdown, source.markdownPath)) throw new Error("Invalid PR proposal Markdown");
-          const { title, status, requires } = convertMetadataToJson(extractMetadata(markdown).metadata);
-          result[key] = { ...source, title, status, requires, timestamp: new Date().toISOString() };
+          const { title, status, requires, created } = convertMetadataToJson(extractMetadata(markdown).metadata);
+          result[key] = { ...source, title, status, requires, created, timestamp: new Date().toISOString() };
           validated.add(key);
         } catch (error: any) {
           console.warn(`Could not refresh ${repo} PR #${prNo}, proposal ${key}: ${error.message}`);
