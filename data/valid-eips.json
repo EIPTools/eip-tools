@@ -5,7 +5,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/10768/head/EIPS/eip-0.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:15.067Z"
+    "timestamp": "2026-12-20T02:32:25.146Z"
   },
   "1": {
     "title": "EIP Purpose and Guidelines",
@@ -1192,7 +1192,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1701/head/ERCS/erc-1404.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:35.223Z"
+    "timestamp": "2026-12-20T02:33:48.888Z"
   },
   "1417": {
     "title": "Poll Standard",
@@ -1415,7 +1415,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1754/head/ERCS/erc-1643.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:31.630Z"
+    "timestamp": "2026-12-20T02:33:44.763Z"
   },
   "1679": {
     "title": "\"Hardfork Meta: Istanbul\"",
@@ -1521,7 +1521,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:10:05.614Z"
+    "timestamp": "2026-12-20T02:34:21.091Z"
   },
   "1767": {
     "title": "GraphQL interface to Ethereum node data",
@@ -4495,7 +4495,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/10917/head/EIPS/eip-5555.md",
     "prState": "open",
     "status": "New",
-    "timestamp": "2026-12-19T16:08:06.415Z"
+    "timestamp": "2026-12-20T02:32:16.350Z"
   },
   "5559": {
     "title": "Cross Chain Write Deferral Protocol",
@@ -5610,7 +5610,7 @@
       "165",
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:55.475Z"
+    "timestamp": "2026-12-20T02:34:10.168Z"
   },
   "6888": {
     "title": "Arithmetic verification at EVM level",
@@ -6017,7 +6017,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:10:06.300Z"
+    "timestamp": "2026-12-20T02:34:21.763Z"
   },
   "7291": {
     "title": "Purpose bound money",
@@ -6566,7 +6566,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1211/head/ERCS/erc-7551.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:54.734Z"
+    "timestamp": "2026-12-20T02:34:09.285Z"
   },
   "7555": {
     "title": "Single Sign-On for Account Discovery",
@@ -6892,7 +6892,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/11762/head/EIPS/eip-7605.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:36.154Z"
+    "timestamp": "2026-12-20T02:31:51.296Z"
   },
   "7607": {
     "title": "Hardfork Meta - Fusaka",
@@ -7197,7 +7197,7 @@
       "721",
       "7632"
     ],
-    "timestamp": "2026-12-19T16:10:05.436Z"
+    "timestamp": "2026-12-20T02:34:20.592Z"
   },
   "7654": {
     "title": "Request Method Types",
@@ -7246,7 +7246,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:10:07.068Z"
+    "timestamp": "2026-12-20T02:34:22.311Z"
   },
   "7662": {
     "title": "AI Agent NFTs",
@@ -7318,7 +7318,7 @@
     "prState": "closed",
     "prHeadSha": "a22d818a19e712de956ffc297e417ad8333de9df",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:07.087Z"
+    "timestamp": "2026-12-20T02:34:22.557Z"
   },
   "7673": {
     "title": "Distinguishable base256emoji Addresses",
@@ -7448,7 +7448,7 @@
     "prState": "closed",
     "prHeadSha": "c16d59ea5f499a2f6d93216d43af8e0743805d35",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:07.739Z"
+    "timestamp": "2026-12-20T02:34:22.965Z"
   },
   "7691": {
     "title": "Blob throughput increase",
@@ -7566,7 +7566,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:10:07.725Z"
+    "timestamp": "2026-12-20T02:34:23.184Z"
   },
   "7705": {
     "title": "NONREENTRANT and REENTRANT opcodes",
@@ -7645,7 +7645,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:10:08.487Z"
+    "timestamp": "2026-12-20T02:34:23.667Z"
   },
   "7715": {
     "title": "Request Permissions from Wallets",
@@ -7671,7 +7671,7 @@
     "prState": "closed",
     "prHeadSha": "945eeabe222f0be7b4ff4ba017814f651cbfe7f1",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:43.582Z"
+    "timestamp": "2026-12-20T02:32:55.991Z"
   },
   "7719": {
     "title": "P2P History Network",
@@ -7684,7 +7684,7 @@
       "7643",
       "7718"
     ],
-    "timestamp": "2026-12-19T16:08:43.829Z"
+    "timestamp": "2026-12-20T02:32:56.078Z"
   },
   "7720": {
     "title": "Deferred Token Transfer",
@@ -7895,7 +7895,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:10:08.804Z"
+    "timestamp": "2026-12-20T02:34:24.008Z"
   },
   "7753": {
     "title": "Proof-Based Escrow V2",
@@ -7908,7 +7908,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:10:08.904Z"
+    "timestamp": "2026-12-20T02:34:24.133Z"
   },
   "7754": {
     "title": "Tamperproof Extension Wallets API (TWIST)",
@@ -7930,7 +7930,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:10:09.003Z"
+    "timestamp": "2026-12-20T02:34:24.279Z"
   },
   "7756": {
     "title": "EOF/EVM Trace Specification",
@@ -7953,7 +7953,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:10:09.106Z"
+    "timestamp": "2026-12-20T02:34:24.394Z"
   },
   "7758": {
     "title": "Transfer With Authorization",
@@ -8004,7 +8004,7 @@
     "requires": [
       "1193"
     ],
-    "timestamp": "2026-12-19T16:10:09.222Z"
+    "timestamp": "2026-12-20T02:34:24.475Z"
   },
   "7764": {
     "title": "Buyer-Seller Negotiable Pricing",
@@ -8014,7 +8014,7 @@
     "prState": "closed",
     "prHeadSha": "5eb48a8a881e7a831e39e3239b49714662640599",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:09.821Z"
+    "timestamp": "2026-12-20T02:34:25.132Z"
   },
   "7765": {
     "title": "Privileged Non-Fungible Tokens Tied To RWA",
@@ -8071,7 +8071,7 @@
     "prState": "closed",
     "prHeadSha": "f89e504bdaf46023a618b6864886ecc916521451",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:09.912Z"
+    "timestamp": "2026-12-20T02:34:25.212Z"
   },
   "7772": {
     "title": "Partial Gas Sponsorship",
@@ -8084,7 +8084,7 @@
     "requires": [
       "4337"
     ],
-    "timestamp": "2026-12-19T16:10:10.623Z"
+    "timestamp": "2026-12-20T02:34:25.842Z"
   },
   "7773": {
     "title": "Hardfork Meta - Glamsterdam",
@@ -8386,7 +8386,7 @@
       "2718",
       "2930"
     ],
-    "timestamp": "2026-12-19T16:08:44.040Z"
+    "timestamp": "2026-12-20T02:32:56.608Z"
   },
   "7811": {
     "title": "Wallet Asset Discovery",
@@ -8421,7 +8421,7 @@
     "prState": "closed",
     "prHeadSha": "4c17e3a5c9082dab779baf819bf2f5731ad64b05",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:44.241Z"
+    "timestamp": "2026-12-20T02:32:56.722Z"
   },
   "7815": {
     "title": "Swap Order Routing Interface",
@@ -8431,7 +8431,7 @@
     "prState": "closed",
     "prHeadSha": "70e96af4539a39ed2bf564ec3559fb45159ff223",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:10.705Z"
+    "timestamp": "2026-12-20T02:34:25.940Z"
   },
   "7816": {
     "title": "Schnorr Signatures for EVM Applications",
@@ -8441,7 +8441,7 @@
     "prState": "closed",
     "prHeadSha": "c7fbc8d34f13be5a5c4d32f274e28d3e0dd2a5a0",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:11.462Z"
+    "timestamp": "2026-12-20T02:34:26.593Z"
   },
   "7817": {
     "title": "dApp Security Policy Standard",
@@ -8451,7 +8451,7 @@
     "prState": "closed",
     "prHeadSha": "7dcb08c67f07fd4437047c5e594e9231fb2b8d33",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:11.385Z"
+    "timestamp": "2026-12-20T02:34:26.590Z"
   },
   "7818": {
     "title": "Expirable ERC-20",
@@ -8503,7 +8503,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/728/head/ERCS/erc-7824.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:04.819Z"
+    "timestamp": "2026-12-20T02:34:20.298Z"
   },
   "7825": {
     "title": "Transaction Gas Limit Cap",
@@ -8523,7 +8523,7 @@
     "requires": [
       "2470"
     ],
-    "timestamp": "2026-12-19T16:10:11.882Z"
+    "timestamp": "2026-12-20T02:34:27.138Z"
   },
   "7827": {
     "title": "JSON Contract with Value Version Control",
@@ -8609,7 +8609,7 @@
     "prState": "closed",
     "prHeadSha": "4d80df3c3e58f2698c587108ac5331e5658007b7",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:12.206Z"
+    "timestamp": "2026-12-20T02:34:27.377Z"
   },
   "7836": {
     "title": "Wallet Call Preparation API",
@@ -8636,7 +8636,7 @@
     "prState": "closed",
     "prHeadSha": "91492da47dc98fb462a7975881e1707bbd84850a",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:12.608Z"
+    "timestamp": "2026-12-20T02:34:27.921Z"
   },
   "7839": {
     "title": "Unified Network Configuration",
@@ -8645,7 +8645,7 @@
     "prState": "closed",
     "prHeadSha": "6f598f5b016072f262ef22e404dfb59322d2a7b2",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:44.677Z"
+    "timestamp": "2026-12-20T02:32:56.885Z"
   },
   "7840": {
     "title": "Add blob schedule to EL config files",
@@ -8675,7 +8675,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/774/head/ERCS/erc-7844.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:04.791Z"
+    "timestamp": "2026-12-20T02:34:20.036Z"
   },
   "7845": {
     "title": "Universal Orchestrator RPC",
@@ -8726,7 +8726,7 @@
     "prState": "closed",
     "prHeadSha": "0f0cf2c1b7a1f110c4347c295611ec62b06e58ea",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:13.049Z"
+    "timestamp": "2026-12-20T02:34:28.138Z"
   },
   "7855": {
     "title": "Fungible Token with gas rebates",
@@ -8771,7 +8771,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:10:04.589Z"
+    "timestamp": "2026-12-20T02:34:19.795Z"
   },
   "7861": {
     "title": "ERC-721 Verifiable Credential Extension",
@@ -8812,7 +8812,7 @@
     "prState": "closed",
     "prHeadSha": "690e20e7650baedf58a81ecaa999e242b440104e",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:13.379Z"
+    "timestamp": "2026-12-20T02:34:28.680Z"
   },
   "7866": {
     "title": "Decentralised User Profiles",
@@ -8840,7 +8840,7 @@
     "prState": "closed",
     "prHeadSha": "c90b69fdbdf505857c63d54d4973fae2b7f0e81b",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:13.902Z"
+    "timestamp": "2026-12-20T02:34:28.936Z"
   },
   "7870": {
     "title": "Hardware and Bandwidth Recommendations",
@@ -8939,7 +8939,7 @@
     "requires": [
       "<1559>"
     ],
-    "timestamp": "2026-12-19T16:08:44.773Z"
+    "timestamp": "2026-12-20T02:32:57.322Z"
   },
   "7882": {
     "title": "Wallet Call Simulation API",
@@ -8952,7 +8952,7 @@
       "5792",
       "7836"
     ],
-    "timestamp": "2026-12-19T16:10:03.893Z"
+    "timestamp": "2026-12-20T02:34:19.049Z"
   },
   "7883": {
     "title": "ModExp Gas Cost Increase",
@@ -9024,7 +9024,7 @@
     "requires": [
       "2718"
     ],
-    "timestamp": "2026-12-19T16:08:45.131Z"
+    "timestamp": "2026-12-20T02:32:57.590Z"
   },
   "7891": {
     "title": "Splitting and Merging of NFTs",
@@ -9063,7 +9063,7 @@
     "prState": "closed",
     "prHeadSha": "655ee393500c94c2263c0317c18a45d0f2111f00",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:14.089Z"
+    "timestamp": "2026-12-20T02:34:29.489Z"
   },
   "7895": {
     "title": "API for Hierarchical Accounts",
@@ -9111,7 +9111,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:08:45.411Z"
+    "timestamp": "2026-12-20T02:32:57.597Z"
   },
   "7901": {
     "title": "Stateless mempool transaction",
@@ -9120,7 +9120,7 @@
     "prState": "closed",
     "prHeadSha": "7770f20e23d15448d4f42ba8997c67bf9f66f479",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:45.595Z"
+    "timestamp": "2026-12-20T02:32:58.150Z"
   },
   "7902": {
     "title": "Wallet Capabilities for Account Abstraction",
@@ -9196,7 +9196,7 @@
       "721",
       "1155"
     ],
-    "timestamp": "2026-12-19T16:10:15.102Z"
+    "timestamp": "2026-12-20T02:34:29.749Z"
   },
   "7910": {
     "title": "eth_config JSON-RPC Method",
@@ -9233,7 +9233,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/987/head/ERCS/erc-7914.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:03.275Z"
+    "timestamp": "2026-12-20T02:34:18.627Z"
   },
   "7915": {
     "title": "Adaptive mean reversion blob pricing",
@@ -9327,7 +9327,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:10:03.174Z"
+    "timestamp": "2026-12-20T02:34:18.363Z"
   },
   "7925": {
     "title": "Optional RPC Methods `eth_sendBlobs`  and `eth_getBlobsStatus`",
@@ -9336,7 +9336,7 @@
     "prState": "closed",
     "prHeadSha": "23a1bf3356eefe8aebdb161f78644f8f472db570",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:45.908Z"
+    "timestamp": "2026-12-20T02:32:58.355Z"
   },
   "7927": {
     "title": "History Expiry Meta",
@@ -9377,7 +9377,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1016/head/ERCS/erc-7931.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:02.518Z"
+    "timestamp": "2026-12-20T02:34:17.742Z"
   },
   "7932": {
     "title": "Secondary Signature Algorithms",
@@ -9396,7 +9396,7 @@
     "requires": [
       "681"
     ],
-    "timestamp": "2026-12-19T16:08:46.115Z"
+    "timestamp": "2026-12-20T02:32:58.258Z"
   },
   "7934": {
     "title": "RLP Execution Block Size Limit",
@@ -9503,7 +9503,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/9792/head/EIPS/eip-7948.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:38.970Z"
+    "timestamp": "2026-12-20T02:32:51.012Z"
   },
   "7949": {
     "title": "Genesis File Format",
@@ -9665,7 +9665,7 @@
     "requires": [
       "8"
     ],
-    "timestamp": "2026-12-19T16:08:46.240Z"
+    "timestamp": "2026-12-20T02:32:58.882Z"
   },
   "7968": {
     "title": "Owner-Authorized Token Transfer Protocol",
@@ -9693,7 +9693,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:10:00.444Z"
+    "timestamp": "2026-12-20T02:34:15.643Z"
   },
   "7971": {
     "title": "Hard Limits for Transient Storage",
@@ -9711,7 +9711,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1087/head/ERCS/erc-7972.md",
     "prState": "open",
     "status": "Review",
-    "timestamp": "2026-12-19T16:10:00.132Z"
+    "timestamp": "2026-12-20T02:34:15.368Z"
   },
   "7973": {
     "title": "Warm Account Write Metering",
@@ -9729,7 +9729,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1088/head/ERCS/erc-7974.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:59.892Z"
+    "timestamp": "2026-12-20T02:34:15.122Z"
   },
   "7975": {
     "title": "eth/70 - Partial Block Receipt Lists",
@@ -9758,7 +9758,7 @@
     "prState": "closed",
     "prHeadSha": "6b6b55f0243ad54e3fcbbe7055ebfa29e5f5e3eb",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:15.254Z"
+    "timestamp": "2026-12-20T02:34:30.337Z"
   },
   "7978": {
     "title": "Non‑Fungible Account Tokens",
@@ -9774,7 +9774,7 @@
       "4337",
       "7579"
     ],
-    "timestamp": "2026-12-19T16:09:59.816Z"
+    "timestamp": "2026-12-20T02:34:14.911Z"
   },
   "7979": {
     "title": "Call and Return Opcodes for the EVM",
@@ -9814,7 +9814,7 @@
       "3668",
       "4804"
     ],
-    "timestamp": "2026-12-19T16:09:59.457Z"
+    "timestamp": "2026-12-20T02:34:14.544Z"
   },
   "7983": {
     "title": "Granular Transaction Types",
@@ -9823,7 +9823,7 @@
     "prState": "closed",
     "prHeadSha": "7807e5e9b2b4361caa3f9141de22d81eddf71c3c",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:46.559Z"
+    "timestamp": "2026-12-20T02:32:59.051Z"
   },
   "7984": {
     "title": "Confidential Fungible Token",
@@ -9854,7 +9854,7 @@
       "1967",
       "7201"
     ],
-    "timestamp": "2026-12-19T16:09:59.217Z"
+    "timestamp": "2026-12-20T02:34:14.257Z"
   },
   "7987": {
     "title": "Transaction Gas Limit Cap at 16,777,216",
@@ -9863,7 +9863,7 @@
     "prState": "closed",
     "prHeadSha": "cf80ec75c8dbeceeb77d47783864baab7d5936a3",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:46.797Z"
+    "timestamp": "2026-12-20T02:32:59.180Z"
   },
   "7988": {
     "title": "Minimal Avatar Smart Wallet (MASW)",
@@ -9884,7 +9884,7 @@
     "requires": [
       "681"
     ],
-    "timestamp": "2026-12-19T16:09:59.241Z"
+    "timestamp": "2026-12-20T02:34:14.451Z"
   },
   "7990": {
     "title": "Opcode for arbitrary bytecode execution",
@@ -9892,7 +9892,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/10036/head/EIPS/eip-7990.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:35.452Z"
+    "timestamp": "2026-12-20T02:32:47.301Z"
   },
   "7992": {
     "title": "Verifiable ML Model Inference (ZKML)",
@@ -9923,7 +9923,7 @@
     "requires": [
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:57.704Z"
+    "timestamp": "2026-12-20T02:34:12.670Z"
   },
   "7996": {
     "title": "Contract Feature Detection",
@@ -10004,7 +10004,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:57.506Z"
+    "timestamp": "2026-12-20T02:34:12.325Z"
   },
   "8004": {
     "title": "Trustless Agents",
@@ -10028,7 +10028,7 @@
       "1559",
       "2718"
     ],
-    "timestamp": "2026-12-19T16:08:31.360Z"
+    "timestamp": "2026-12-20T02:32:42.859Z"
   },
   "8006": {
     "title": "Universal Policy Engine",
@@ -10037,7 +10037,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1179/head/ERCS/erc-8006.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:56.964Z"
+    "timestamp": "2026-12-20T02:34:11.671Z"
   },
   "8007": {
     "title": "Glamsterdam Gas Repricings",
@@ -10075,7 +10075,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:56.379Z"
+    "timestamp": "2026-12-20T02:34:11.474Z"
   },
   "8010": {
     "title": "Pre-delegated Signature Verification",
@@ -10089,7 +10089,7 @@
       "6492",
       "7702"
     ],
-    "timestamp": "2026-12-19T16:09:56.460Z"
+    "timestamp": "2026-12-20T02:34:11.226Z"
   },
   "8011": {
     "title": "Multidimensional Gas Metering",
@@ -10127,7 +10127,7 @@
       "7732",
       "8012"
     ],
-    "timestamp": "2026-12-19T16:08:46.992Z"
+    "timestamp": "2026-12-20T02:32:59.656Z"
   },
   "8015": {
     "title": "Remove `deposit` and `eth1data` fields",
@@ -10179,7 +10179,7 @@
       "4337",
       "5792"
     ],
-    "timestamp": "2026-12-19T16:09:54.854Z"
+    "timestamp": "2026-12-20T02:34:09.527Z"
   },
   "8022": {
     "title": "Calldata run-length encoding scheme",
@@ -10187,7 +10187,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/10335/head/EIPS/eip-8022.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:26.328Z"
+    "timestamp": "2026-12-20T02:32:37.342Z"
   },
   "8023": {
     "title": "Multi-step Contract Ownership",
@@ -10229,7 +10229,7 @@
     "requires": [
       "5792"
     ],
-    "timestamp": "2026-12-19T16:09:54.262Z"
+    "timestamp": "2026-12-20T02:34:08.907Z"
   },
   "8027": {
     "title": "Recurring Subscription NFT",
@@ -10242,7 +10242,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:09:54.090Z"
+    "timestamp": "2026-12-20T02:34:08.641Z"
   },
   "8028": {
     "title": "Data Anchoring Token (DAT)",
@@ -10251,7 +10251,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1219/head/ERCS/erc-8028.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:53.587Z"
+    "timestamp": "2026-12-20T02:34:08.125Z"
   },
   "8030": {
     "title": "P256 algorithm support",
@@ -10300,7 +10300,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:52.956Z"
+    "timestamp": "2026-12-20T02:34:07.542Z"
   },
   "8036": {
     "title": "MultiTrustCredential (MTC) ZK Presentation",
@@ -10313,7 +10313,7 @@
       "165",
       "8035"
     ],
-    "timestamp": "2026-12-19T16:09:52.934Z"
+    "timestamp": "2026-12-20T02:34:07.458Z"
   },
   "8037": {
     "title": "State Creation Gas Cost Increase",
@@ -10349,7 +10349,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1238/head/ERCS/erc-8039.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:52.824Z"
+    "timestamp": "2026-12-20T02:34:07.267Z"
   },
   "8040": {
     "title": "ESG Tokenization Protocol",
@@ -10395,7 +10395,7 @@
       "4337",
       "7579"
     ],
-    "timestamp": "2026-12-19T16:09:52.218Z"
+    "timestamp": "2026-12-20T02:34:06.546Z"
   },
   "8045": {
     "title": "Exclude Slashed Validators from Proposing",
@@ -10462,7 +10462,7 @@
       "7871",
       "8026"
     ],
-    "timestamp": "2026-12-19T16:09:51.601Z"
+    "timestamp": "2026-12-20T02:34:06.058Z"
   },
   "8051": {
     "title": "Precompile for ML-DSA signature verification",
@@ -10591,7 +10591,7 @@
       "1271",
       "7204"
     ],
-    "timestamp": "2026-12-19T16:09:51.232Z"
+    "timestamp": "2026-12-20T02:34:05.696Z"
   },
   "8065": {
     "title": "Zero Knowledge Token Wrapper",
@@ -10626,7 +10626,7 @@
       "1271",
       "7564"
     ],
-    "timestamp": "2026-12-19T16:09:51.212Z"
+    "timestamp": "2026-12-20T02:34:05.396Z"
   },
   "8068": {
     "title": "Neutral effective balance design",
@@ -10731,7 +10731,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/10807/head/EIPS/eip-8082.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:12.483Z"
+    "timestamp": "2026-12-20T02:32:22.542Z"
   },
   "8083": {
     "title": "Time-Bound Access Control",
@@ -10743,7 +10743,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:50.598Z"
+    "timestamp": "2026-12-20T02:34:04.887Z"
   },
   "8084": {
     "title": "Zero-knowledge proof metadata",
@@ -10779,7 +10779,7 @@
     "requires": [
       "7573"
     ],
-    "timestamp": "2026-12-19T16:09:50.459Z"
+    "timestamp": "2026-12-20T02:34:04.725Z"
   },
   "8088": {
     "title": "Cross-Chain Tracking",
@@ -10791,7 +10791,7 @@
     "requires": [
       "155"
     ],
-    "timestamp": "2026-12-19T16:09:50.150Z"
+    "timestamp": "2026-12-20T02:34:04.545Z"
   },
   "8089": {
     "title": "Smart Contract Lifecycle Registry",
@@ -10800,7 +10800,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1363/head/ERCS/erc-8089.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:49.952Z"
+    "timestamp": "2026-12-20T02:34:04.175Z"
   },
   "8090": {
     "title": "Relayer-Protected Gasless Swaps",
@@ -10812,7 +10812,7 @@
     "requires": [
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:49.814Z"
+    "timestamp": "2026-12-20T02:34:04.043Z"
   },
   "8091": {
     "title": "Privacy Address Format",
@@ -10821,7 +10821,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1373/head/ERCS/erc-8091.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:49.569Z"
+    "timestamp": "2026-12-20T02:34:03.880Z"
   },
   "8092": {
     "title": "Associated Accounts",
@@ -10846,7 +10846,7 @@
       "20",
       "7503"
     ],
-    "timestamp": "2026-12-19T16:09:49.299Z"
+    "timestamp": "2026-12-20T02:34:03.437Z"
   },
   "8094": {
     "title": "eth/vhash - Blob-Aware Mempool",
@@ -10864,7 +10864,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1384/head/ERCS/erc-8095.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:49.206Z"
+    "timestamp": "2026-12-20T02:34:03.420Z"
   },
   "8096": {
     "title": "Increase Gas Cost of Point Evaluation",
@@ -10887,7 +10887,7 @@
       "165",
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:48.873Z"
+    "timestamp": "2026-12-20T02:34:03.223Z"
   },
   "8099": {
     "title": "MEVless Protocol",
@@ -10929,7 +10929,7 @@
       "712",
       "8103"
     ],
-    "timestamp": "2026-12-19T16:09:48.482Z"
+    "timestamp": "2026-12-20T02:34:02.654Z"
   },
   "8103": {
     "title": "Permissioned Authorization Object (PPO)",
@@ -10941,7 +10941,7 @@
     "requires": [
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:48.590Z"
+    "timestamp": "2026-12-20T02:34:02.780Z"
   },
   "8104": {
     "title": "Real World Asset (RWA) Disclosure URI",
@@ -10953,7 +10953,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:48.109Z"
+    "timestamp": "2026-12-20T02:34:02.055Z"
   },
   "8105": {
     "title": "Universal Enshrined Encrypted Mempool",
@@ -11023,7 +11023,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:47.751Z"
+    "timestamp": "2026-12-20T02:34:01.865Z"
   },
   "8113": {
     "title": "Series Accounting for Incentivized Vaults",
@@ -11047,7 +11047,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:47.306Z"
+    "timestamp": "2026-12-20T02:34:01.347Z"
   },
   "8115": {
     "title": "Batch priority fees at end of block",
@@ -11088,7 +11088,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:47.310Z"
+    "timestamp": "2026-12-20T02:34:01.380Z"
   },
   "8119": {
     "title": "Parameterized Storage Keys",
@@ -11146,7 +11146,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:47.159Z"
+    "timestamp": "2026-12-20T02:34:01.184Z"
   },
   "8125": {
     "title": "Temporary Contract Storage",
@@ -11195,7 +11195,7 @@
       "6492",
       "7702"
     ],
-    "timestamp": "2026-12-19T16:09:46.696Z"
+    "timestamp": "2026-12-20T02:34:00.539Z"
   },
   "8129": {
     "title": "Non-Transferable Token",
@@ -11208,7 +11208,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:09:46.336Z"
+    "timestamp": "2026-12-20T02:34:00.332Z"
   },
   "8130": {
     "title": "Keystore Accounts",
@@ -11247,7 +11247,7 @@
     "requires": [
       "5792"
     ],
-    "timestamp": "2026-12-19T16:09:46.045Z"
+    "timestamp": "2026-12-20T02:33:59.894Z"
   },
   "8133": {
     "title": "Network Upgrade Naming",
@@ -11325,7 +11325,7 @@
       "2",
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:45.974Z"
+    "timestamp": "2026-12-20T02:33:59.918Z"
   },
   "8140": {
     "title": "Token Gas Payments for EIP-8130",
@@ -11337,7 +11337,7 @@
     "requires": [
       "8130"
     ],
-    "timestamp": "2026-12-19T16:08:47.392Z"
+    "timestamp": "2026-12-20T02:32:59.853Z"
   },
   "8141": {
     "title": "Frame Transaction",
@@ -11391,7 +11391,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1508/head/ERCS/erc-8144.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:45.650Z"
+    "timestamp": "2026-12-20T02:33:59.638Z"
   },
   "8146": {
     "title": "Block Access List Sidecars",
@@ -11411,7 +11411,7 @@
     "prState": "closed",
     "prHeadSha": "2d1c8ba73b54311a5d81bb69128f0406415617d0",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:15.770Z"
+    "timestamp": "2026-12-20T02:34:30.429Z"
   },
   "8148": {
     "title": "Custom sweep threshold for validators",
@@ -11442,7 +11442,7 @@
     "requires": [
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:45.389Z"
+    "timestamp": "2026-12-20T02:33:59.218Z"
   },
   "8151": {
     "title": "Account Code Restricted ecRecover",
@@ -11483,7 +11483,7 @@
       "2535",
       "7201"
     ],
-    "timestamp": "2026-12-19T16:09:45.273Z"
+    "timestamp": "2026-12-20T02:33:59.049Z"
   },
   "8156": {
     "title": "Agent Onchain Metadata",
@@ -11498,7 +11498,7 @@
       "8004",
       "8048"
     ],
-    "timestamp": "2026-12-19T16:10:15.926Z"
+    "timestamp": "2026-12-20T02:34:31.130Z"
   },
   "8158": {
     "title": "Invariant Layout Guard Opcode",
@@ -11529,7 +11529,7 @@
       "191",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:10:16.555Z"
+    "timestamp": "2026-12-20T02:34:31.234Z"
   },
   "8161": {
     "title": "Transferable Tokenized Vault Requests",
@@ -11554,7 +11554,7 @@
       "2612",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:44.584Z"
+    "timestamp": "2026-12-20T02:33:58.514Z"
   },
   "8163": {
     "title": "Reserve `EXTENSION (0xae)` opcode",
@@ -11620,7 +11620,7 @@
       "8141",
       "8430"
     ],
-    "timestamp": "2026-12-19T16:09:44.476Z"
+    "timestamp": "2026-12-20T02:33:58.381Z"
   },
   "8169": {
     "title": "Historical Ownership Extension for ERC-721",
@@ -11645,7 +11645,7 @@
       "721",
       "6551"
     ],
-    "timestamp": "2026-12-19T16:09:43.974Z"
+    "timestamp": "2026-12-20T02:33:57.592Z"
   },
   "8171": {
     "title": "Token Bound Account (Agent Registry)",
@@ -11659,7 +11659,7 @@
       "721",
       "6551"
     ],
-    "timestamp": "2026-12-19T16:09:43.802Z"
+    "timestamp": "2026-12-20T02:33:57.737Z"
   },
   "8172": {
     "title": "Delayed Metadata Update Extension",
@@ -11672,7 +11672,7 @@
       "721",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:43.475Z"
+    "timestamp": "2026-12-20T02:33:57.138Z"
   },
   "8173": {
     "title": "Foundations of EVM Control Flow",
@@ -11691,7 +11691,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:44.163Z"
+    "timestamp": "2026-12-20T02:33:57.779Z"
   },
   "8175": {
     "title": "Composable Transaction",
@@ -11722,7 +11722,7 @@
     "prState": "closed",
     "prHeadSha": "8e4139760bddd58e0f4b1447839488026c0d2dba",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:47.798Z"
+    "timestamp": "2026-12-20T02:33:00.687Z"
   },
   "8178": {
     "title": "Binary SSZ Transport for the Engine API",
@@ -11763,7 +11763,7 @@
       "6551",
       "7857"
     ],
-    "timestamp": "2026-12-19T16:09:42.492Z"
+    "timestamp": "2026-12-20T02:33:56.375Z"
   },
   "8182": {
     "title": "Private ETH and ERC-20 Transfers",
@@ -11805,7 +11805,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1580/head/ERCS/erc-8185.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:42.411Z"
+    "timestamp": "2026-12-20T02:33:56.193Z"
   },
   "8186": {
     "title": "Deterministic Accounts for Identifiers",
@@ -11818,7 +11818,7 @@
       "165",
       "8185"
     ],
-    "timestamp": "2026-12-19T16:09:42.251Z"
+    "timestamp": "2026-12-20T02:33:56.022Z"
   },
   "8187": {
     "title": "Token Puller",
@@ -11863,7 +11863,7 @@
       "20",
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:41.749Z"
+    "timestamp": "2026-12-20T02:33:55.519Z"
   },
   "8191": {
     "title": "Onchain Recurring Payments",
@@ -11875,7 +11875,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:41.584Z"
+    "timestamp": "2026-12-20T02:33:55.334Z"
   },
   "8192": {
     "title": "Mandated Execution for Tokenized Vaults",
@@ -11891,7 +11891,7 @@
       "1271",
       "4626"
     ],
-    "timestamp": "2026-12-19T16:09:41.213Z"
+    "timestamp": "2026-12-20T02:33:55.090Z"
   },
   "8194": {
     "title": "Payment-Gated Transaction Relay (PGTR)",
@@ -11904,7 +11904,7 @@
       "20",
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:40.908Z"
+    "timestamp": "2026-12-20T02:33:54.635Z"
   },
   "8195": {
     "title": "Task Market Protocol (TMP)",
@@ -11919,7 +11919,7 @@
       "8004",
       "8194"
     ],
-    "timestamp": "2026-12-19T16:09:40.608Z"
+    "timestamp": "2026-12-20T02:33:54.454Z"
   },
   "8196": {
     "title": "AI Agent Authenticated Wallet",
@@ -12020,7 +12020,7 @@
       "1271",
       "5267"
     ],
-    "timestamp": "2026-12-19T16:09:40.571Z"
+    "timestamp": "2026-12-20T02:33:54.247Z"
   },
   "8204": {
     "title": "Token Payments",
@@ -12029,7 +12029,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1617/head/ERCS/erc-8204.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:40.303Z"
+    "timestamp": "2026-12-20T02:33:54.062Z"
   },
   "8205": {
     "title": "Withdrawal credentials preregistration",
@@ -12053,7 +12053,7 @@
       "3860",
       "7954"
     ],
-    "timestamp": "2026-12-19T16:07:42.726Z"
+    "timestamp": "2026-12-20T02:31:55.645Z"
   },
   "8209": {
     "title": "Commit-Reveal Transaction Frames",
@@ -12074,7 +12074,7 @@
     "requires": [
       "8183"
     ],
-    "timestamp": "2026-12-19T16:09:39.646Z"
+    "timestamp": "2026-12-20T02:33:53.396Z"
   },
   "8211": {
     "title": "Smart Batching",
@@ -12086,7 +12086,7 @@
     "requires": [
       "7964"
     ],
-    "timestamp": "2026-12-19T16:09:39.228Z"
+    "timestamp": "2026-12-20T02:33:52.894Z"
   },
   "8212": {
     "title": "Block-scoped transient storage opcodes",
@@ -12098,7 +12098,7 @@
       "1153",
       "2200"
     ],
-    "timestamp": "2026-12-19T16:07:42.322Z"
+    "timestamp": "2026-12-20T02:31:56.159Z"
   },
   "8213": {
     "title": "Wallet Signature and Calldata Digest Display",
@@ -12111,7 +12111,7 @@
       "191",
       "712"
     ],
-    "timestamp": "2026-12-19T16:09:39.000Z"
+    "timestamp": "2026-12-20T02:33:52.724Z"
   },
   "8214": {
     "title": "Buy Now Pay Later (BNPL)",
@@ -12136,7 +12136,7 @@
     "requires": [
       "2718"
     ],
-    "timestamp": "2026-12-19T16:07:41.626Z"
+    "timestamp": "2026-12-20T02:31:54.872Z"
   },
   "8216": {
     "title": "Slot-Based Equipment for ERC-6551 Accounts",
@@ -12151,7 +12151,7 @@
       "1155",
       "6551"
     ],
-    "timestamp": "2026-12-19T16:09:38.610Z"
+    "timestamp": "2026-12-20T02:33:52.332Z"
   },
   "8217": {
     "title": "Agent NFT Identity Bindings",
@@ -12173,7 +12173,7 @@
     "requires": [
       "2537"
     ],
-    "timestamp": "2026-12-19T16:09:38.542Z"
+    "timestamp": "2026-12-20T02:33:52.128Z"
   },
   "8219": {
     "title": "Checked Arithmetic Opcodes",
@@ -12192,7 +12192,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:37.990Z"
+    "timestamp": "2026-12-20T02:33:51.640Z"
   },
   "8221": {
     "title": "Wallet Title Deeds",
@@ -12212,7 +12212,7 @@
       "5267",
       "7739"
     ],
-    "timestamp": "2026-12-19T16:09:37.826Z"
+    "timestamp": "2026-12-20T02:33:51.476Z"
   },
   "8222": {
     "title": "Lean Staking",
@@ -12235,7 +12235,7 @@
       "2718",
       "7708"
     ],
-    "timestamp": "2026-12-19T16:07:39.870Z"
+    "timestamp": "2026-12-20T02:31:53.728Z"
   },
   "8224": {
     "title": "Counterfactual Transaction",
@@ -12255,7 +12255,7 @@
       "7708",
       "7904"
     ],
-    "timestamp": "2026-12-19T16:07:39.200Z"
+    "timestamp": "2026-12-20T02:31:53.432Z"
   },
   "8225": {
     "title": "ECRECOVER Native Key Awareness",
@@ -12267,7 +12267,7 @@
       "2929",
       "8164"
     ],
-    "timestamp": "2026-12-19T16:07:39.661Z"
+    "timestamp": "2026-12-20T02:31:53.434Z"
   },
   "8226": {
     "title": "Regulated Agent Mandate",
@@ -12291,7 +12291,7 @@
       "20",
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:37.180Z"
+    "timestamp": "2026-12-20T02:33:50.821Z"
   },
   "8228": {
     "title": "Cryptographic Amnesia",
@@ -12303,7 +12303,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:36.945Z"
+    "timestamp": "2026-12-20T02:33:50.442Z"
   },
   "8229": {
     "title": "FHE Computation Verification",
@@ -12315,7 +12315,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:36.677Z"
+    "timestamp": "2026-12-20T02:33:50.653Z"
   },
   "8230": {
     "title": "Self-Explanatory Smart Contract Instruction",
@@ -12324,7 +12324,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1683/head/ERCS/erc-8230.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:36.447Z"
+    "timestamp": "2026-12-20T02:33:50.213Z"
   },
   "8231": {
     "title": "Post-Quantum Key Registry",
@@ -12336,7 +12336,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:36.293Z"
+    "timestamp": "2026-12-20T02:33:49.791Z"
   },
   "8232": {
     "title": "Onchain Agency for Represented RWAs",
@@ -12351,7 +12351,7 @@
       "8004",
       "8183"
     ],
-    "timestamp": "2026-12-19T16:09:35.930Z"
+    "timestamp": "2026-12-20T02:33:49.805Z"
   },
   "8233": {
     "title": "Warden - Secure Token Custody Contract",
@@ -12363,7 +12363,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:35.834Z"
+    "timestamp": "2026-12-20T02:33:49.619Z"
   },
   "8234": {
     "title": "Referable NFTs Authorization",
@@ -12385,7 +12385,7 @@
     "requires": [
       "1"
     ],
-    "timestamp": "2026-12-19T16:07:38.489Z"
+    "timestamp": "2026-12-20T02:31:52.672Z"
   },
   "8236": {
     "title": "Deferred-Settlement Fungible Tokens",
@@ -12398,7 +12398,7 @@
       "20",
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:35.633Z"
+    "timestamp": "2026-12-20T02:33:48.891Z"
   },
   "8237": {
     "title": "Independent CL/EL Sync",
@@ -12421,7 +12421,7 @@
       "165",
       "4337"
     ],
-    "timestamp": "2026-12-19T16:09:35.069Z"
+    "timestamp": "2026-12-20T02:33:48.447Z"
   },
   "8239": {
     "title": "Agent Skill Registry",
@@ -12435,7 +12435,7 @@
       "8004",
       "8183"
     ],
-    "timestamp": "2026-12-19T16:09:34.952Z"
+    "timestamp": "2026-12-20T02:33:48.188Z"
   },
   "8240": {
     "title": "Trust Infrastructure for Agents and Assets",
@@ -12447,7 +12447,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:34.493Z"
+    "timestamp": "2026-12-20T02:33:47.821Z"
   },
   "8241": {
     "title": "Protocol Control Disclosure",
@@ -12459,7 +12459,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:34.463Z"
+    "timestamp": "2026-12-20T02:33:47.803Z"
   },
   "8242": {
     "title": "H3 Spatial Identity Extension for On-Chain Agents",
@@ -12471,7 +12471,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:39.225Z"
+    "timestamp": "2026-12-20T02:33:52.947Z"
   },
   "8243": {
     "title": "Batching Attestations at Source",
@@ -12491,7 +12491,7 @@
       "1193",
       "6963"
     ],
-    "timestamp": "2026-12-19T16:09:34.297Z"
+    "timestamp": "2026-12-20T02:33:47.526Z"
   },
   "8245": {
     "title": "Permissioned Vault Registrar",
@@ -12505,7 +12505,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:33.860Z"
+    "timestamp": "2026-12-20T02:33:46.963Z"
   },
   "8246": {
     "title": "Remove SELFDESTRUCT Burn",
@@ -12538,7 +12538,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:33.582Z"
+    "timestamp": "2026-12-20T02:33:46.735Z"
   },
   "8249": {
     "title": "Generic Relayer Architecture for Smart Accounts",
@@ -12669,7 +12669,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1748/head/ERCS/erc-8263.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:32.288Z"
+    "timestamp": "2026-12-20T02:33:45.637Z"
   },
   "8264": {
     "title": "AI Agent Memory Access Rights",
@@ -12681,7 +12681,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:32.133Z"
+    "timestamp": "2026-12-20T02:33:45.209Z"
   },
   "8265": {
     "title": "Prepared Transaction Envelope",
@@ -12698,7 +12698,7 @@
       "5792",
       "6492"
     ],
-    "timestamp": "2026-12-19T16:09:31.632Z"
+    "timestamp": "2026-12-20T02:33:44.995Z"
   },
   "8266": {
     "title": "Expiring Nonces for Frame Transactions",
@@ -12721,7 +12721,7 @@
       "165",
       "725"
     ],
-    "timestamp": "2026-12-19T16:10:18.683Z"
+    "timestamp": "2026-12-20T02:34:33.405Z"
   },
   "8268": {
     "title": "Storage Roots in Block Access Lists",
@@ -12742,7 +12742,7 @@
     "requires": [
       "8264"
     ],
-    "timestamp": "2026-12-19T16:09:31.481Z"
+    "timestamp": "2026-12-20T02:33:44.499Z"
   },
   "8270": {
     "title": "Canonical Validator Wrapper",
@@ -12756,7 +12756,7 @@
       "7002",
       "7251"
     ],
-    "timestamp": "2026-12-19T16:09:30.982Z"
+    "timestamp": "2026-12-20T02:33:44.118Z"
   },
   "8272": {
     "title": "Recent Roots for Frame Transactions",
@@ -12798,7 +12798,7 @@
       "712",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:30.802Z"
+    "timestamp": "2026-12-20T02:33:43.805Z"
   },
   "8276": {
     "title": "Non-Fungible Multi-Token ownerOf",
@@ -12815,7 +12815,7 @@
       "5615",
       "6909"
     ],
-    "timestamp": "2026-12-19T16:09:30.990Z"
+    "timestamp": "2026-12-20T02:33:44.093Z"
   },
   "8278": {
     "title": "Service Objects",
@@ -12828,7 +12828,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:09:30.305Z"
+    "timestamp": "2026-12-20T02:33:43.265Z"
   },
   "8279": {
     "title": "Block Access List Byte Floor",
@@ -12859,7 +12859,7 @@
       "165",
       "7201"
     ],
-    "timestamp": "2026-12-19T16:09:29.508Z"
+    "timestamp": "2026-12-20T02:33:42.465Z"
   },
   "8281": {
     "title": "Observation Commitment Protocol",
@@ -12896,7 +12896,7 @@
       "7730",
       "8176"
     ],
-    "timestamp": "2026-12-19T16:09:29.085Z"
+    "timestamp": "2026-12-20T02:33:42.143Z"
   },
   "8284": {
     "title": "Wallet-Scoped Token Pull Execution",
@@ -12909,7 +12909,7 @@
       "20",
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:28.992Z"
+    "timestamp": "2026-12-20T02:33:41.954Z"
   },
   "8285": {
     "title": "Wallet-Scoped NFT Pull Execution",
@@ -12922,7 +12922,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:09:28.765Z"
+    "timestamp": "2026-12-20T02:33:41.808Z"
   },
   "8286": {
     "title": "Modular Accounts for Frame Transactions",
@@ -12942,7 +12942,7 @@
     "prState": "closed",
     "prHeadSha": "3347f7f48fe921a7bff9826e40fe7f81a25da3cb",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:10:19.434Z"
+    "timestamp": "2026-12-20T02:34:34.148Z"
   },
   "8288": {
     "title": "In-mempool signature and proof aggregation",
@@ -12986,7 +12986,7 @@
     "requires": [
       "8288"
     ],
-    "timestamp": "2026-12-19T16:10:20.217Z"
+    "timestamp": "2026-12-20T02:34:34.984Z"
   },
   "8292": {
     "title": "Post-Quantum Attestation Aggregators",
@@ -13002,7 +13002,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1806/head/ERCS/erc-8293.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:28.443Z"
+    "timestamp": "2026-12-20T02:33:41.425Z"
   },
   "8294": {
     "title": "Validation Network for ERC-8004",
@@ -13100,7 +13100,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1819/head/ERCS/erc-8303.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:28.346Z"
+    "timestamp": "2026-12-20T02:33:41.116Z"
   },
   "8304": {
     "title": "Trustless log and transaction index",
@@ -13121,7 +13121,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:27.876Z"
+    "timestamp": "2026-12-20T02:33:40.983Z"
   },
   "8306": {
     "title": "Role-Based Timelock Operation",
@@ -13133,7 +13133,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:27.773Z"
+    "timestamp": "2026-12-20T02:33:40.754Z"
   },
   "8307": {
     "title": "Smart Contract Emergency State",
@@ -13145,7 +13145,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:27.646Z"
+    "timestamp": "2026-12-20T02:33:40.398Z"
   },
   "8308": {
     "title": "Smart Contract Emergency Response",
@@ -13157,7 +13157,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:27.164Z"
+    "timestamp": "2026-12-20T02:33:40.282Z"
   },
   "8309": {
     "title": "Gateway Mesh Sync Protocol for CCIP-Read",
@@ -13200,7 +13200,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:27.087Z"
+    "timestamp": "2026-12-20T02:33:39.975Z"
   },
   "8313": {
     "title": "Protocol Interaction Manifest",
@@ -13214,7 +13214,7 @@
       "5792",
       "7702"
     ],
-    "timestamp": "2026-12-19T16:09:27.036Z"
+    "timestamp": "2026-12-20T02:33:39.761Z"
   },
   "8314": {
     "title": "Contract Role Naming",
@@ -13226,7 +13226,7 @@
     "requires": [
       "7820"
     ],
-    "timestamp": "2026-12-19T16:09:26.375Z"
+    "timestamp": "2026-12-20T02:33:39.032Z"
   },
   "8315": {
     "title": "Contract Role Semantics",
@@ -13238,7 +13238,7 @@
     "requires": [
       "5982"
     ],
-    "timestamp": "2026-12-19T16:09:25.859Z"
+    "timestamp": "2026-12-20T02:33:38.626Z"
   },
   "8316": {
     "title": "Programmable Settlement Locks",
@@ -13269,7 +13269,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:26.427Z"
+    "timestamp": "2026-12-20T02:33:39.256Z"
   },
   "8319": {
     "title": "Regulatory Compliance Protocol",
@@ -13305,7 +13305,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1850/head/ERCS/erc-8322.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:25.744Z"
+    "timestamp": "2026-12-20T02:33:38.354Z"
   },
   "8323": {
     "title": "Source-Token Agent Binding for ERC-8004",
@@ -13330,7 +13330,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:25.143Z"
+    "timestamp": "2026-12-20T02:33:37.904Z"
   },
   "8325": {
     "title": "Asset Anchor Registry",
@@ -13393,7 +13393,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1861/head/ERCS/erc-8331.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:25.059Z"
+    "timestamp": "2026-12-20T02:33:37.632Z"
   },
   "8332": {
     "title": "Physical Reserve Registry",
@@ -13405,7 +13405,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:24.429Z"
+    "timestamp": "2026-12-20T02:33:37.238Z"
   },
   "8333": {
     "title": "Align Checkpoint with Epoch Boundary Block",
@@ -13420,7 +13420,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/11905/head/EIPS/eip-8334.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:33.428Z"
+    "timestamp": "2026-12-20T02:31:49.684Z"
   },
   "8335": {
     "title": "Account-Level Transfer With Authorization",
@@ -13438,7 +13438,7 @@
       "4337",
       "7528"
     ],
-    "timestamp": "2026-12-19T16:09:24.464Z"
+    "timestamp": "2026-12-20T02:33:36.933Z"
   },
   "8337": {
     "title": "Validated EVM Code",
@@ -13476,7 +13476,7 @@
       "1271",
       "8141"
     ],
-    "timestamp": "2026-12-19T16:09:23.521Z"
+    "timestamp": "2026-12-20T02:33:36.221Z"
   },
   "8340": {
     "title": "Transaction Metadata Encoding",
@@ -13489,7 +13489,7 @@
       "5792",
       "8130"
     ],
-    "timestamp": "2026-12-19T16:09:23.076Z"
+    "timestamp": "2026-12-20T02:33:35.707Z"
   },
   "8341": {
     "title": "Partial Execution Payload Commitments",
@@ -13500,7 +13500,7 @@
     "requires": [
       "7732"
     ],
-    "timestamp": "2026-12-19T16:07:32.761Z"
+    "timestamp": "2026-12-20T02:31:49.041Z"
   },
   "8342": {
     "title": "Verifiable Invoice Commitment (VIC)",
@@ -13523,7 +13523,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:22.825Z"
+    "timestamp": "2026-12-20T02:33:35.552Z"
   },
   "8344": {
     "title": "Relational Agent Registry",
@@ -13537,7 +13537,7 @@
       "721",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:22.698Z"
+    "timestamp": "2026-12-20T02:33:35.589Z"
   },
   "8346": {
     "title": "Translation Files for ERC-7730 Descriptors",
@@ -13550,7 +13550,7 @@
       "7730",
       "8176"
     ],
-    "timestamp": "2026-12-19T16:09:22.401Z"
+    "timestamp": "2026-12-20T02:33:35.069Z"
   },
   "8347": {
     "title": "Offline State Migration to the PBT",
@@ -13608,7 +13608,7 @@
       "20",
       "1155"
     ],
-    "timestamp": "2026-12-19T16:09:21.912Z"
+    "timestamp": "2026-12-20T02:33:34.799Z"
   },
   "8352": {
     "title": "Cross-Chain Event Archive",
@@ -13617,7 +13617,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/1914/head/ERCS/erc-8352.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:21.589Z"
+    "timestamp": "2026-12-20T02:33:34.403Z"
   },
   "8353": {
     "title": "Staked Weighted Verification Gate",
@@ -13629,7 +13629,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:21.630Z"
+    "timestamp": "2026-12-20T02:33:34.328Z"
   },
   "8354": {
     "title": "Confidential Agent Policy Verdicts",
@@ -13703,7 +13703,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/12063/head/EIPS/eip-8359.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:30.294Z"
+    "timestamp": "2026-12-20T02:31:47.499Z"
   },
   "8360": {
     "title": "TCREATE Opcode",
@@ -13734,7 +13734,7 @@
       "8141",
       "8288"
     ],
-    "timestamp": "2026-12-19T16:07:29.255Z"
+    "timestamp": "2026-12-20T02:31:46.822Z"
   },
   "8363": {
     "title": "Tapered Issuance Burn",
@@ -13771,7 +13771,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:20.346Z"
+    "timestamp": "2026-12-20T02:33:33.211Z"
   },
   "8367": {
     "title": "Balance sunset for retired BLS validators",
@@ -13825,7 +13825,7 @@
       "721",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:20.361Z"
+    "timestamp": "2026-12-20T02:33:33.180Z"
   },
   "8371": {
     "title": "RowDAS - Distributed Blob Reconstruction",
@@ -13871,7 +13871,7 @@
     "requires": [
       "7732"
     ],
-    "timestamp": "2026-12-19T16:07:26.859Z"
+    "timestamp": "2026-12-20T02:31:45.022Z"
   },
   "8376": {
     "title": "Token Launch Abuse Detection and Remediation",
@@ -13906,7 +13906,7 @@
       "20",
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:20.268Z"
+    "timestamp": "2026-12-20T02:33:33.082Z"
   },
   "8379": {
     "title": "Top-up Sync",
@@ -13927,7 +13927,7 @@
       "7579",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:19.656Z"
+    "timestamp": "2026-12-20T02:33:32.539Z"
   },
   "8382": {
     "title": "Private Referable NFTs",
@@ -13953,7 +13953,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/12207/head/EIPS/eip-8384.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:23.380Z"
+    "timestamp": "2026-12-20T02:31:42.480Z"
   },
   "8386": {
     "title": "Transaction Events View",
@@ -13964,7 +13964,7 @@
     "requires": [
       "8130"
     ],
-    "timestamp": "2026-12-19T16:07:22.929Z"
+    "timestamp": "2026-12-20T02:31:41.680Z"
   },
   "8387": {
     "title": "Stateless Accounts",
@@ -13978,7 +13978,7 @@
       "7702",
       "8130"
     ],
-    "timestamp": "2026-12-19T16:07:22.682Z"
+    "timestamp": "2026-12-20T02:31:41.545Z"
   },
   "8388": {
     "title": "Keystore Signatures for Execution Txs",
@@ -13995,7 +13995,7 @@
       "7702",
       "8130"
     ],
-    "timestamp": "2026-12-19T16:07:22.315Z"
+    "timestamp": "2026-12-20T02:31:41.381Z"
   },
   "8390": {
     "title": "Remove the Sync Committee",
@@ -14015,7 +14015,7 @@
       "1271",
       "5313"
     ],
-    "timestamp": "2026-12-19T16:09:19.220Z"
+    "timestamp": "2026-12-20T02:33:32.046Z"
   },
   "8393": {
     "title": "Tokenized Carbon Credits with Retirement",
@@ -14028,7 +14028,7 @@
       "165",
       "1155"
     ],
-    "timestamp": "2026-12-19T16:09:18.824Z"
+    "timestamp": "2026-12-20T02:33:31.576Z"
   },
   "8394": {
     "title": "Post-quantum-ready deposit contract",
@@ -14061,7 +14061,7 @@
       "7702",
       "8128"
     ],
-    "timestamp": "2026-12-19T16:09:18.596Z"
+    "timestamp": "2026-12-20T02:33:31.549Z"
   },
   "8397": {
     "title": "Frame Authenticator Signatures",
@@ -14093,7 +14093,7 @@
       "7708",
       "8401"
     ],
-    "timestamp": "2026-12-19T16:08:48.100Z"
+    "timestamp": "2026-12-20T02:33:00.668Z"
   },
   "8401": {
     "title": "Portable Account Keystore",
@@ -14109,7 +14109,7 @@
       "1271",
       "6780"
     ],
-    "timestamp": "2026-12-19T16:08:48.206Z"
+    "timestamp": "2026-12-20T02:33:00.784Z"
   },
   "8402": {
     "title": "Advanced Account Controls",
@@ -14122,7 +14122,7 @@
       "8398",
       "8401"
     ],
-    "timestamp": "2026-12-19T16:08:48.310Z"
+    "timestamp": "2026-12-20T02:33:00.952Z"
   },
   "8403": {
     "title": "Account Authority Lifecycle",
@@ -14160,7 +14160,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:17.932Z"
+    "timestamp": "2026-12-20T02:33:30.556Z"
   },
   "8408": {
     "title": "eth/73 - Indexed Cell Requests",
@@ -14210,7 +14210,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:17.422Z"
+    "timestamp": "2026-12-20T02:33:30.260Z"
   },
   "8413": {
     "title": "Decouple Stake from Validator Registration",
@@ -14221,7 +14221,7 @@
     "requires": [
       "7251"
     ],
-    "timestamp": "2026-12-19T16:07:19.698Z"
+    "timestamp": "2026-12-20T02:31:38.657Z"
   },
   "8414": {
     "title": "Token-Bound Task Tenders",
@@ -14245,7 +14245,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:09:11.993Z"
+    "timestamp": "2026-12-20T02:33:25.147Z"
   },
   "8416": {
     "title": "Epoch-Based Fixed-Rate Vault",
@@ -14261,7 +14261,7 @@
       "7540",
       "7575"
     ],
-    "timestamp": "2026-12-19T16:09:17.263Z"
+    "timestamp": "2026-12-20T02:33:29.925Z"
   },
   "8418": {
     "title": "Itemized Non-Fungible Token",
@@ -14274,7 +14274,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:09:17.085Z"
+    "timestamp": "2026-12-20T02:33:29.724Z"
   },
   "8419": {
     "title": "Know-Your-Agent (KYA) Framework",
@@ -14296,7 +14296,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/2026/head/ERCS/erc-8420.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:16.607Z"
+    "timestamp": "2026-12-20T02:33:29.233Z"
   },
   "8421": {
     "title": "Frame Transaction Alternative Mempools",
@@ -14313,7 +14313,7 @@
       "8141",
       "8250"
     ],
-    "timestamp": "2026-12-19T16:09:16.211Z"
+    "timestamp": "2026-12-20T02:33:29.056Z"
   },
   "8423": {
     "title": "ERC-721 Burn Record Extension",
@@ -14377,7 +14377,7 @@
       "7528",
       "7702"
     ],
-    "timestamp": "2026-12-19T16:09:15.941Z"
+    "timestamp": "2026-12-20T02:33:28.587Z"
   },
   "8428": {
     "title": "ERC-721 Lineage Registry",
@@ -14405,7 +14405,7 @@
       "7251",
       "7928"
     ],
-    "timestamp": "2026-12-19T16:07:17.075Z"
+    "timestamp": "2026-12-20T02:31:35.781Z"
   },
   "8430": {
     "title": "AA Transaction Type",
@@ -14432,7 +14432,7 @@
       "165",
       "721"
     ],
-    "timestamp": "2026-12-19T16:11:10.399Z"
+    "timestamp": "2026-12-20T02:35:25.832Z"
   },
   "8432": {
     "title": "Onchain IP Asset and License Registry",
@@ -14520,7 +14520,7 @@
     "requires": [
       "1967"
     ],
-    "timestamp": "2026-12-19T16:09:15.779Z"
+    "timestamp": "2026-12-20T02:33:28.446Z"
   },
   "8439": {
     "title": "Settlement-Decoupled Nanopayment Ledger",
@@ -14544,7 +14544,7 @@
       "7732",
       "8025"
     ],
-    "timestamp": "2026-12-19T16:07:15.454Z"
+    "timestamp": "2026-12-20T02:31:34.320Z"
   },
   "8441": {
     "title": "Hybrid post-quantum stealth address scheme",
@@ -14587,7 +14587,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/12527/head/EIPS/eip-8445.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:13.928Z"
+    "timestamp": "2026-12-20T02:31:32.806Z"
   },
   "8446": {
     "title": "Cross-Chain Client Gateway for CCIP-Read",
@@ -14675,7 +14675,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/12566/head/EIPS/eip-8453.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:12.025Z"
+    "timestamp": "2026-12-20T02:31:30.995Z"
   },
   "8454": {
     "title": "AIFi Unit Framework",
@@ -14894,7 +14894,7 @@
       "20",
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:13.571Z"
+    "timestamp": "2026-12-20T02:33:26.763Z"
   },
   "8473": {
     "title": "uRWA Policy",
@@ -14916,7 +14916,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:13.207Z"
+    "timestamp": "2026-12-20T02:33:26.429Z"
   },
   "8475": {
     "title": "ERC-20 Outgoing Window Limits",
@@ -14928,7 +14928,7 @@
     "requires": [
       "20"
     ],
-    "timestamp": "2026-12-19T16:09:13.112Z"
+    "timestamp": "2026-12-20T02:33:26.295Z"
   },
   "8476": {
     "title": "Permanent EOA Delegation Opt-Out",
@@ -14990,7 +14990,7 @@
       "8408",
       "8512"
     ],
-    "timestamp": "2026-12-19T16:07:10.819Z"
+    "timestamp": "2026-12-20T02:31:29.219Z"
   },
   "8480": {
     "title": "Sovereign Multi-Issuer Cross-Chain Transfer",
@@ -15045,7 +15045,7 @@
     "requires": [
       "7843"
     ],
-    "timestamp": "2026-12-19T16:07:09.762Z"
+    "timestamp": "2026-12-20T02:31:28.267Z"
   },
   "8485": {
     "title": "NFT Controlled Application Spaces",
@@ -15064,7 +15064,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/2146/head/ERCS/erc-8486.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:12.382Z"
+    "timestamp": "2026-12-20T02:33:25.624Z"
   },
   "8487": {
     "title": "Separate execution credits and billing credits",
@@ -15073,7 +15073,7 @@
     "prState": "closed",
     "prHeadSha": "0e0d8a9203d6793acab12ca28f097ec2aeded145",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:48.201Z"
+    "timestamp": "2026-12-20T02:33:00.918Z"
   },
   "8488": {
     "title": "Versioned Opcodes for Gas Repricing",
@@ -15149,7 +15149,7 @@
     "requires": [
       "8439"
     ],
-    "timestamp": "2026-12-19T16:09:11.746Z"
+    "timestamp": "2026-12-20T02:33:24.992Z"
   },
   "8495": {
     "title": "Token Metadata JSON Schema and Processing",
@@ -15192,7 +15192,7 @@
       "8272",
       "8369"
     ],
-    "timestamp": "2026-12-19T16:08:48.540Z"
+    "timestamp": "2026-12-20T02:33:01.453Z"
   },
   "8498": {
     "title": "Namespaced State Transitions for SBTs",
@@ -15242,7 +15242,7 @@
       "165",
       "7930"
     ],
-    "timestamp": "2026-12-19T16:09:11.129Z"
+    "timestamp": "2026-12-20T02:33:24.417Z"
   },
   "8504": {
     "title": "Proof frames for leanSPHINCS signatures",
@@ -15253,7 +15253,7 @@
     "requires": [
       "8141"
     ],
-    "timestamp": "2026-12-19T16:07:05.822Z"
+    "timestamp": "2026-12-20T02:31:24.056Z"
   },
   "8505": {
     "title": "Evaluated Work Records",
@@ -15268,7 +15268,7 @@
       "8004",
       "8217"
     ],
-    "timestamp": "2026-12-19T16:09:10.865Z"
+    "timestamp": "2026-12-20T02:33:23.990Z"
   },
   "8506": {
     "title": "AI Inference Token Onchain",
@@ -15318,7 +15318,7 @@
       "3009",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:10.549Z"
+    "timestamp": "2026-12-20T02:33:23.771Z"
   },
   "8511": {
     "title": "Policy-Enforced Agent Accounts",
@@ -15332,7 +15332,7 @@
       "712",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:09:10.144Z"
+    "timestamp": "2026-12-20T02:33:23.325Z"
   },
   "8512": {
     "title": "eth/74 - Dependency Proof Exchange",
@@ -15354,7 +15354,7 @@
       "7732",
       "8411"
     ],
-    "timestamp": "2026-12-19T16:07:01.195Z"
+    "timestamp": "2026-12-20T02:31:19.302Z"
   },
   "8514": {
     "title": "Bounded Storage Credit and Debit",
@@ -15367,7 +15367,7 @@
       "2929",
       "3529"
     ],
-    "timestamp": "2026-12-19T16:07:01.024Z"
+    "timestamp": "2026-12-20T02:31:19.254Z"
   },
   "8515": {
     "title": "GPU Collateral Evidence",
@@ -15393,7 +15393,7 @@
       "1271",
       "5267"
     ],
-    "timestamp": "2026-12-19T16:09:07.768Z"
+    "timestamp": "2026-12-20T02:33:21.237Z"
   },
   "8517": {
     "title": "Post-Quantum Validator Seed Derivation",
@@ -15418,7 +15418,7 @@
       "8437",
       "8504"
     ],
-    "timestamp": "2026-12-19T16:08:48.945Z"
+    "timestamp": "2026-12-20T02:33:01.798Z"
   },
   "8519": {
     "title": "Post-Quantum Validator and Builder Keystore",
@@ -15465,7 +15465,7 @@
       "8479",
       "8512"
     ],
-    "timestamp": "2026-12-19T16:07:00.303Z"
+    "timestamp": "2026-12-20T02:31:18.221Z"
   },
   "8523": {
     "title": "AI Cell Completeness Framework",
@@ -15478,7 +15478,7 @@
       "165",
       "6372"
     ],
-    "timestamp": "2026-12-19T16:09:06.488Z"
+    "timestamp": "2026-12-20T02:33:19.664Z"
   },
   "8524": {
     "title": "Cryptographic Proof Attachment",
@@ -15529,7 +15529,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/2232/head/ERCS/erc-8528.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:06.961Z"
+    "timestamp": "2026-12-20T02:33:19.993Z"
   },
   "8529": {
     "title": "Fast leanVM Proof Broadcast (WOOF)",
@@ -15540,7 +15540,7 @@
     "requires": [
       "8450"
     ],
-    "timestamp": "2026-12-19T16:06:52.846Z"
+    "timestamp": "2026-12-20T02:31:09.939Z"
   },
   "8530": {
     "title": "Post-Quantum Consensus Signatures",
@@ -15566,7 +15566,7 @@
       "8483",
       "8530"
     ],
-    "timestamp": "2026-12-19T16:06:51.399Z"
+    "timestamp": "2026-12-20T02:31:08.464Z"
   },
   "8532": {
     "title": "Finality Participation Cap",
@@ -15578,7 +15578,7 @@
       "7251",
       "8530"
     ],
-    "timestamp": "2026-12-19T16:06:51.310Z"
+    "timestamp": "2026-12-20T02:31:08.389Z"
   },
   "8534": {
     "title": "Redeemable Dual Nature Token Pair",
@@ -15592,7 +15592,7 @@
       "721",
       "7631"
     ],
-    "timestamp": "2026-12-19T16:09:04.879Z"
+    "timestamp": "2026-12-20T02:33:18.196Z"
   },
   "8535": {
     "title": "Content-Addressed Proof Verifier Registry",
@@ -15606,7 +15606,7 @@
       "1052",
       "7702"
     ],
-    "timestamp": "2026-12-19T16:09:04.578Z"
+    "timestamp": "2026-12-20T02:33:17.685Z"
   },
   "8536": {
     "title": "Swarm Task Recruitment",
@@ -15623,7 +15623,7 @@
       "8414",
       "8447"
     ],
-    "timestamp": "2026-12-19T16:09:04.257Z"
+    "timestamp": "2026-12-20T02:33:17.479Z"
   },
   "8537": {
     "title": "Agent Coevolution",
@@ -15635,7 +15635,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:03.991Z"
+    "timestamp": "2026-12-20T02:33:17.282Z"
   },
   "8538": {
     "title": "Precompiles for SLH-DSA Verification",
@@ -15657,7 +15657,7 @@
       "7702",
       "7932"
     ],
-    "timestamp": "2026-12-19T16:09:03.010Z"
+    "timestamp": "2026-12-20T02:33:16.111Z"
   },
   "8544": {
     "title": "Custodied Physical Asset Redemption",
@@ -15672,7 +15672,7 @@
       "4906",
       "5192"
     ],
-    "timestamp": "2026-12-19T16:09:02.704Z"
+    "timestamp": "2026-12-20T02:33:15.941Z"
   },
   "8545": {
     "title": "Restricted Cold Storage Vault",
@@ -15688,7 +15688,7 @@
       "1153",
       "3855"
     ],
-    "timestamp": "2026-12-19T16:09:02.300Z"
+    "timestamp": "2026-12-20T02:33:15.447Z"
   },
   "8546": {
     "title": "TRUST - Typed Regulatory Uniformity",
@@ -15704,7 +15704,7 @@
       "7943",
       "8319"
     ],
-    "timestamp": "2026-12-19T16:09:01.995Z"
+    "timestamp": "2026-12-20T02:33:15.210Z"
   },
   "8547": {
     "title": "Post-Quantum Agent Attestations",
@@ -15717,7 +15717,7 @@
       "712",
       "8004"
     ],
-    "timestamp": "2026-12-19T16:09:02.070Z"
+    "timestamp": "2026-12-20T02:33:15.225Z"
   },
   "8548": {
     "title": "Agent Trial Balance",
@@ -15730,7 +15730,7 @@
       "165",
       "8454"
     ],
-    "timestamp": "2026-12-19T16:09:01.213Z"
+    "timestamp": "2026-12-20T02:33:14.551Z"
   },
   "8549": {
     "title": "Post-Quantum Account Facts",
@@ -15743,7 +15743,7 @@
       "165",
       "4337"
     ],
-    "timestamp": "2026-12-19T16:09:00.668Z"
+    "timestamp": "2026-12-20T02:33:13.889Z"
   },
   "8550": {
     "title": "Common Signature Representations",
@@ -15751,7 +15751,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/12868/head/EIPS/eip-8550.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:06:45.818Z"
+    "timestamp": "2026-12-20T02:31:02.879Z"
   },
   "8551": {
     "title": "Verifiable Inference and Action Gating",
@@ -15764,7 +15764,7 @@
       "165",
       "712"
     ],
-    "timestamp": "2026-12-19T16:08:59.374Z"
+    "timestamp": "2026-12-20T02:33:12.668Z"
   },
   "8552": {
     "title": "Winner-Only Weighted Voting",
@@ -15776,7 +15776,7 @@
     "requires": [
       "6372"
     ],
-    "timestamp": "2026-12-19T16:08:58.934Z"
+    "timestamp": "2026-12-20T02:33:12.239Z"
   },
   "8553": {
     "title": "Chained Winternitz One-Time Keys",
@@ -15790,7 +15790,7 @@
       "7579",
       "7913"
     ],
-    "timestamp": "2026-12-19T16:08:58.745Z"
+    "timestamp": "2026-12-20T02:33:12.078Z"
   },
   "8555": {
     "title": "State Gas Refill on SELFDESTRUCT",
@@ -15804,7 +15804,7 @@
       "8037",
       "8246"
     ],
-    "timestamp": "2026-12-19T16:06:44.632Z"
+    "timestamp": "2026-12-20T02:31:01.354Z"
   },
   "8556": {
     "title": "Post-Quantum Privacy Pool",
@@ -15813,7 +15813,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/2362/head/ERCS/erc-8556.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:57.777Z"
+    "timestamp": "2026-12-20T02:33:11.097Z"
   },
   "8558": {
     "title": "Post-Quantum Orbit Consensus",
@@ -15866,7 +15866,7 @@
     "requires": [
       "8141"
     ],
-    "timestamp": "2026-12-19T16:06:40.974Z"
+    "timestamp": "2026-12-20T02:30:57.908Z"
   },
   "8563": {
     "title": "Keccak-f[1600] Permutation Opcode",
@@ -15874,7 +15874,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/12961/head/EIPS/eip-8563.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:06:39.601Z"
+    "timestamp": "2026-12-20T02:30:56.636Z"
   },
   "8565": {
     "title": "VOUCH Instruction for ecRecover",
@@ -15897,7 +15897,7 @@
       "165",
       "8447"
     ],
-    "timestamp": "2026-12-19T16:08:54.111Z"
+    "timestamp": "2026-12-20T02:33:06.979Z"
   },
   "8569": {
     "title": "Threshold Quorum Verifiers",
@@ -15910,7 +15910,7 @@
       "165",
       "1271"
     ],
-    "timestamp": "2026-12-19T16:08:53.627Z"
+    "timestamp": "2026-12-20T02:33:06.971Z"
   },
   "8801": {
     "title": "Post-Quantum Account",
@@ -15924,7 +15924,7 @@
       "7702",
       "8355"
     ],
-    "timestamp": "2026-12-19T16:09:03.894Z"
+    "timestamp": "2026-12-20T02:33:17.028Z"
   },
   "8802": {
     "title": "Post-Quantum Typed Data Signatures",
@@ -15938,7 +15938,7 @@
       "1271",
       "8355"
     ],
-    "timestamp": "2026-12-19T16:09:03.627Z"
+    "timestamp": "2026-12-20T02:33:16.799Z"
   },
   "8803": {
     "title": "Post-Quantum Encryption to an Account",
@@ -15947,7 +15947,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/ERCs/refs/pull/2310/head/ERCS/erc-8803.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:09:03.339Z"
+    "timestamp": "2026-12-20T02:33:16.572Z"
   },
   "8804": {
     "title": "Cryptographic Capability Declaration",
@@ -15959,7 +15959,7 @@
     "requires": [
       "165"
     ],
-    "timestamp": "2026-12-19T16:09:03.257Z"
+    "timestamp": "2026-12-20T02:33:16.360Z"
   },
   "9000": {
     "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
@@ -15967,7 +15967,7 @@
     "markdownPath": "https://raw.githubusercontent.com/ethereum/EIPs/refs/pull/11456/head/EIPS/eip-9000.md",
     "prState": "open",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:07:43.456Z"
+    "timestamp": "2026-12-20T02:31:56.427Z"
   },
   "12384": {
     "title": "Escalating gas for repeated calls",
@@ -15988,7 +15988,7 @@
     "prState": "closed",
     "prHeadSha": "397a5a07f541d1d535b95a7800c0aabeff3135a5",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:49.305Z"
+    "timestamp": "2026-12-20T02:33:01.762Z"
   },
   "217191": {
     "title": "RE-EN Quantum-Resistant Encryption Standard for Ethereum",
@@ -16011,7 +16011,7 @@
     "prState": "closed",
     "prHeadSha": "4c4a5843976d32dfaabc89409e5cd528fed192c0",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:49.221Z"
+    "timestamp": "2026-12-20T02:33:02.172Z"
   },
   "0000": {
     "title": "Custom Encoding Layout for ERC-7730",
@@ -16032,6 +16032,6 @@
     "prState": "closed",
     "prHeadSha": "51ec293408b6e11ebeddd25c9c3471518d144ebc",
     "status": "Draft",
-    "timestamp": "2026-12-19T16:08:49.792Z"
+    "timestamp": "2026-12-20T02:33:02.699Z"
   }
 }
