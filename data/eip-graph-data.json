@@ -11441,9 +11441,9 @@
     {
       "id": "eip-0000",
       "eipNo": "0000",
-      "title": "Custom Encoding Layout for ERC-7730",
+      "title": "Codeless Default Frame Transaction Account",
       "status": "Draft",
-      "isERC": true
+      "isERC": false
     },
     {
       "id": "eip-0288",
@@ -22208,7 +22208,39 @@
     },
     {
       "source": "eip-0000",
-      "target": "eip-7730"
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7851"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8038"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8151"
     }
   ]
 }
