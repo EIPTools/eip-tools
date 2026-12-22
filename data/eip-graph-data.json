@@ -9251,7 +9251,7 @@
       "id": "eip-8226",
       "eipNo": "8226",
       "title": "Regulated Agent Mandate",
-      "status": "Draft",
+      "status": "Review",
       "isERC": true
     },
     {
@@ -10210,7 +10210,7 @@
       "id": "eip-8376",
       "eipNo": "8376",
       "title": "Token Launch Abuse Detection and Remediation",
-      "status": "Review",
+      "status": "Last Call",
       "isERC": true
     },
     {
@@ -10293,7 +10293,7 @@
     {
       "id": "eip-8391",
       "eipNo": "8391",
-      "title": "Asset Status Interface for Tokenized Assets",
+      "title": "Execution Delegation Framework",
       "status": "Draft",
       "isERC": true
     },
@@ -11355,6 +11355,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8566",
+      "eipNo": "8566",
+      "title": "PQ Light Client Verification",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8568",
       "eipNo": "8568",
       "title": "Swarm Entropy Framework",
@@ -11372,6 +11379,13 @@
       "id": "eip-8570",
       "eipNo": "8570",
       "title": "leanXMSS Leaf Management",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8571",
+      "eipNo": "8571",
+      "title": "Compute Token (CTS-1)",
       "status": "Draft",
       "isERC": true
     },
@@ -11455,7 +11469,7 @@
     {
       "id": "eip-0000",
       "eipNo": "0000",
-      "title": "Codeless Default Frame Transaction Account",
+      "title": "Default Frame Transaction Account",
       "status": "Draft",
       "isERC": false
     },
@@ -20226,11 +20240,11 @@
     },
     {
       "source": "eip-8391",
-      "target": "eip-20"
+      "target": "eip-1271"
     },
     {
       "source": "eip-8391",
-      "target": "eip-165"
+      "target": "eip-5313"
     },
     {
       "source": "eip-8393",
@@ -22165,6 +22179,14 @@
       "target": "eip-8151"
     },
     {
+      "source": "eip-8566",
+      "target": "eip-7732"
+    },
+    {
+      "source": "eip-8566",
+      "target": "eip-8558"
+    },
+    {
       "source": "eip-8568",
       "target": "eip-165"
     },
@@ -22187,6 +22209,14 @@
     {
       "source": "eip-8570",
       "target": "eip-8559"
+    },
+    {
+      "source": "eip-8571",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8571",
+      "target": "eip-165"
     },
     {
       "source": "eip-8801",
@@ -22266,19 +22296,7 @@
     },
     {
       "source": "eip-0000",
-      "target": "eip-7928"
-    },
-    {
-      "source": "eip-0000",
       "target": "eip-7997"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-8037"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-8038"
     },
     {
       "source": "eip-0000",
@@ -22287,6 +22305,10 @@
     {
       "source": "eip-0000",
       "target": "eip-8151"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8565"
     }
   ]
 }
