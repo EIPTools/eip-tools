@@ -3140,7 +3140,7 @@
       "id": "eip-4758",
       "eipNo": "4758",
       "title": "Deactivate SELFDESTRUCT",
-      "status": "Stagnant",
+      "status": "Draft",
       "isERC": false
     },
     {
@@ -10293,7 +10293,7 @@
     {
       "id": "eip-8391",
       "eipNo": "8391",
-      "title": "Execution Delegation Framework",
+      "title": "Asset Status Interface for Tokenized Assets",
       "status": "Draft",
       "isERC": true
     },
@@ -11365,6 +11365,13 @@
       "id": "eip-8569",
       "eipNo": "8569",
       "title": "Threshold Quorum Verifiers",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8570",
+      "eipNo": "8570",
+      "title": "leanXMSS Leaf Management",
       "status": "Draft",
       "isERC": true
     },
@@ -20219,11 +20226,11 @@
     },
     {
       "source": "eip-8391",
-      "target": "eip-1271"
+      "target": "eip-20"
     },
     {
       "source": "eip-8391",
-      "target": "eip-5313"
+      "target": "eip-165"
     },
     {
       "source": "eip-8393",
@@ -22172,6 +22179,14 @@
     {
       "source": "eip-8569",
       "target": "eip-1271"
+    },
+    {
+      "source": "eip-8570",
+      "target": "eip-8483"
+    },
+    {
+      "source": "eip-8570",
+      "target": "eip-8559"
     },
     {
       "source": "eip-8801",
