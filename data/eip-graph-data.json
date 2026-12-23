@@ -10293,7 +10293,7 @@
     {
       "id": "eip-8391",
       "eipNo": "8391",
-      "title": "Asset Status Interface for Tokenized Assets",
+      "title": "Execution Delegation Framework",
       "status": "Draft",
       "isERC": true
     },
@@ -11299,6 +11299,13 @@
       "isERC": true
     },
     {
+      "id": "eip-8554",
+      "eipNo": "8554",
+      "title": "Fast Beacon Block Broadcast",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8555",
       "eipNo": "8555",
       "title": "State Gas Refill on SELFDESTRUCT",
@@ -11330,7 +11337,7 @@
       "id": "eip-8560",
       "eipNo": "8560",
       "title": "Temporarily Disable Attester Slashings",
-      "status": "Draft",
+      "status": "Last Call",
       "isERC": false
     },
     {
@@ -11351,13 +11358,6 @@
       "id": "eip-8563",
       "eipNo": "8563",
       "title": "Keccak-f[1600] Permutation Opcode",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
-      "id": "eip-8566",
-      "eipNo": "8566",
-      "title": "PQ Light Client Verification",
       "status": "Draft",
       "isERC": false
     },
@@ -11385,9 +11385,30 @@
     {
       "id": "eip-8571",
       "eipNo": "8571",
-      "title": "Compute Token (CTS-1)",
+      "title": "Minimal Ethereum Keystore",
       "status": "Draft",
-      "isERC": true
+      "isERC": false
+    },
+    {
+      "id": "eip-8573",
+      "eipNo": "8573",
+      "title": "Default Frame Transaction Account",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8574",
+      "eipNo": "8574",
+      "title": "Native Authenticator EOAs and Delegation",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8576",
+      "eipNo": "8576",
+      "title": "PQ Light Client Verification",
+      "status": "Draft",
+      "isERC": false
     },
     {
       "id": "eip-8801",
@@ -11463,13 +11484,6 @@
       "id": "eip-00000",
       "eipNo": "00000",
       "title": "BLOB Data and Rollup Operator Rewards",
-      "status": "Draft",
-      "isERC": false
-    },
-    {
-      "id": "eip-0000",
-      "eipNo": "0000",
-      "title": "Default Frame Transaction Account",
       "status": "Draft",
       "isERC": false
     },
@@ -20240,11 +20254,11 @@
     },
     {
       "source": "eip-8391",
-      "target": "eip-20"
+      "target": "eip-1271"
     },
     {
       "source": "eip-8391",
-      "target": "eip-165"
+      "target": "eip-5313"
     },
     {
       "source": "eip-8393",
@@ -22107,6 +22121,10 @@
       "target": "eip-7913"
     },
     {
+      "source": "eip-8554",
+      "target": "eip-7732"
+    },
+    {
       "source": "eip-8555",
       "target": "eip-6780"
     },
@@ -22179,14 +22197,6 @@
       "target": "eip-8151"
     },
     {
-      "source": "eip-8566",
-      "target": "eip-7732"
-    },
-    {
-      "source": "eip-8566",
-      "target": "eip-8558"
-    },
-    {
       "source": "eip-8568",
       "target": "eip-165"
     },
@@ -22212,11 +22222,95 @@
     },
     {
       "source": "eip-8571",
-      "target": "eip-20"
+      "target": "eip-4337"
     },
     {
       "source": "eip-8571",
-      "target": "eip-165"
+      "target": "eip-7562"
+    },
+    {
+      "source": "eip-8571",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8571",
+      "target": "eip-7851"
+    },
+    {
+      "source": "eip-8571",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-7851"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-8151"
+    },
+    {
+      "source": "eip-8573",
+      "target": "eip-8565"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-2"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-2718"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-2929"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-3541"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-3607"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-8151"
+    },
+    {
+      "source": "eip-8574",
+      "target": "eip-8430"
+    },
+    {
+      "source": "eip-8576",
+      "target": "eip-7732"
+    },
+    {
+      "source": "eip-8576",
+      "target": "eip-8558"
     },
     {
       "source": "eip-8801",
@@ -22281,34 +22375,6 @@
     {
       "source": "eip-12384",
       "target": "eip-4788"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-712"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-7702"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-7851"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-7997"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-8141"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-8151"
-    },
-    {
-      "source": "eip-0000",
-      "target": "eip-8565"
     }
   ]
 }
