@@ -11425,6 +11425,20 @@
       "isERC": true
     },
     {
+      "id": "eip-8579",
+      "eipNo": "8579",
+      "title": "Compute Token (CTS-1)",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8581",
+      "eipNo": "8581",
+      "title": "Post-Quantum Validator Key Rotation",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -22092,6 +22106,10 @@
     },
     {
       "source": "eip-8547",
+      "target": "eip-5267"
+    },
+    {
+      "source": "eip-8547",
       "target": "eip-8004"
     },
     {
@@ -22361,6 +22379,26 @@
     {
       "source": "eip-8578",
       "target": "eip-8441"
+    },
+    {
+      "source": "eip-8579",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8579",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8581",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-8581",
+      "target": "eip-8483"
+    },
+    {
+      "source": "eip-8581",
+      "target": "eip-8530"
     },
     {
       "source": "eip-8801",
