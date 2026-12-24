@@ -11411,6 +11411,20 @@
       "isERC": false
     },
     {
+      "id": "eip-8577",
+      "eipNo": "8577",
+      "title": "Bitmap-Based Chunk Broadcast",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8578",
+      "eipNo": "8578",
+      "title": "PQ Stealth Account Bootstrap",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -11448,7 +11462,7 @@
     {
       "id": "eip-9999",
       "eipNo": "9999",
-      "title": "PQ Stealth Account Bootstrap",
+      "title": "Private Policy Keystore",
       "status": "Draft",
       "isERC": true
     },
@@ -22269,6 +22283,10 @@
       "target": "eip-8565"
     },
     {
+      "source": "eip-8573",
+      "target": "eip-8571"
+    },
+    {
       "source": "eip-8574",
       "target": "eip-2"
     },
@@ -22313,6 +22331,38 @@
       "target": "eip-8558"
     },
     {
+      "source": "eip-8577",
+      "target": "eip-7732"
+    },
+    {
+      "source": "eip-8577",
+      "target": "eip-8554"
+    },
+    {
+      "source": "eip-8578",
+      "target": "eip-1014"
+    },
+    {
+      "source": "eip-8578",
+      "target": "eip-5564"
+    },
+    {
+      "source": "eip-8578",
+      "target": "eip-6538"
+    },
+    {
+      "source": "eip-8578",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-8578",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-8578",
+      "target": "eip-8441"
+    },
+    {
       "source": "eip-8801",
       "target": "eip-4337"
     },
@@ -22342,27 +22392,15 @@
     },
     {
       "source": "eip-9999",
-      "target": "eip-1014"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-5564"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-6538"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7997"
-    },
-    {
-      "source": "eip-9999",
       "target": "eip-8141"
     },
     {
       "source": "eip-9999",
-      "target": "eip-8441"
+      "target": "eip-8272"
+    },
+    {
+      "source": "eip-9999",
+      "target": "eip-8288"
     },
     {
       "source": "eip-12384",
