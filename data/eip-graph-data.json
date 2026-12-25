@@ -11439,9 +11439,23 @@
       "isERC": false
     },
     {
+      "id": "eip-8582",
+      "eipNo": "8582",
+      "title": "Token-Agnostic Credential Verification",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8583",
       "eipNo": "8583",
       "title": "Trade Document Encumbrance Registry",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8584",
+      "eipNo": "8584",
+      "title": "Agent Random Walk",
       "status": "Draft",
       "isERC": true
     },
@@ -22412,7 +22426,27 @@
       "target": "eip-8530"
     },
     {
+      "source": "eip-8582",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8582",
+      "target": "eip-721"
+    },
+    {
+      "source": "eip-8582",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-8582",
+      "target": "eip-5192"
+    },
+    {
       "source": "eip-8583",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8584",
       "target": "eip-165"
     },
     {
