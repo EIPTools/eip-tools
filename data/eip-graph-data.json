@@ -11439,6 +11439,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8583",
+      "eipNo": "8583",
+      "title": "Trade Document Encumbrance Registry",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -18154,6 +18161,10 @@
     },
     {
       "source": "eip-8141",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-8141",
       "target": "eip-8037"
     },
     {
@@ -22399,6 +22410,10 @@
     {
       "source": "eip-8581",
       "target": "eip-8530"
+    },
+    {
+      "source": "eip-8583",
+      "target": "eip-165"
     },
     {
       "source": "eip-8801",
