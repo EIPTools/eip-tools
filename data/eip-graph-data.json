@@ -11542,6 +11542,13 @@
       "title": "Secure Intents for Agent Coordination",
       "status": "Draft",
       "isERC": false
+    },
+    {
+      "id": "eip-0000",
+      "eipNo": "0000",
+      "title": "EOA-like Default Frame Transaction Account",
+      "status": "Draft",
+      "isERC": false
     }
   ],
   "links": [
@@ -22500,6 +22507,42 @@
     {
       "source": "eip-12384",
       "target": "eip-4788"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7851"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8038"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8141"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8151"
+    },
+    {
+      "source": "eip-0000",
+      "target": "eip-8565"
     }
   ]
 }
