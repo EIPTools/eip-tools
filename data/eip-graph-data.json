@@ -11460,6 +11460,13 @@
       "isERC": true
     },
     {
+      "id": "eip-8585",
+      "eipNo": "8585",
+      "title": "Codeless Post-Quantum EOAs",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -22455,6 +22462,30 @@
     {
       "source": "eip-8584",
       "target": "eip-165"
+    },
+    {
+      "source": "eip-8585",
+      "target": "eip-1014"
+    },
+    {
+      "source": "eip-8585",
+      "target": "eip-2929"
+    },
+    {
+      "source": "eip-8585",
+      "target": "eip-7702"
+    },
+    {
+      "source": "eip-8585",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-8585",
+      "target": "eip-8038"
+    },
+    {
+      "source": "eip-8585",
+      "target": "eip-8141"
     },
     {
       "source": "eip-8801",
