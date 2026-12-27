@@ -11467,6 +11467,13 @@
       "isERC": false
     },
     {
+      "id": "eip-8587",
+      "eipNo": "8587",
+      "title": "Follower Accounts",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -22486,6 +22493,14 @@
     {
       "source": "eip-8585",
       "target": "eip-8141"
+    },
+    {
+      "source": "eip-8587",
+      "target": "eip-1271"
+    },
+    {
+      "source": "eip-8587",
+      "target": "eip-8571"
     },
     {
       "source": "eip-8801",
