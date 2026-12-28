@@ -11481,6 +11481,20 @@
       "isERC": true
     },
     {
+      "id": "eip-8588",
+      "eipNo": "8588",
+      "title": "Disable Post-Quantum Material Registration",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8589",
+      "eipNo": "8589",
+      "title": "Swarm Meeting Protocol",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -22524,6 +22538,30 @@
     {
       "source": "eip-8587",
       "target": "eip-8571"
+    },
+    {
+      "source": "eip-8588",
+      "target": "eip-7685"
+    },
+    {
+      "source": "eip-8588",
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-8588",
+      "target": "eip-8483"
+    },
+    {
+      "source": "eip-8589",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8589",
+      "target": "eip-712"
+    },
+    {
+      "source": "eip-8589",
+      "target": "eip-1271"
     },
     {
       "source": "eip-8801",
