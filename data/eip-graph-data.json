@@ -10307,7 +10307,7 @@
     {
       "id": "eip-8394",
       "eipNo": "8394",
-      "title": "Post-quantum-ready deposit contract",
+      "title": "Post-Quantum Deposit System Contract",
       "status": "Draft",
       "isERC": false
     },
@@ -11544,6 +11544,13 @@
       "isERC": true
     },
     {
+      "id": "eip-8597",
+      "eipNo": "8597",
+      "title": "Asynchronous Vault Claims by Request ID",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -11581,7 +11588,7 @@
     {
       "id": "eip-9999",
       "eipNo": "9999",
-      "title": "Asynchronous Vault Claims by Request ID",
+      "title": "Activation for Dual Nature Token Pairs",
       "status": "Draft",
       "isERC": true
     },
@@ -20442,27 +20449,7 @@
     },
     {
       "source": "eip-8394",
-      "target": "eip-1559"
-    },
-    {
-      "source": "eip-8394",
-      "target": "eip-6110"
-    },
-    {
-      "source": "eip-8394",
-      "target": "eip-7002"
-    },
-    {
-      "source": "eip-8394",
-      "target": "eip-7251"
-    },
-    {
-      "source": "eip-8394",
       "target": "eip-7685"
-    },
-    {
-      "source": "eip-8394",
-      "target": "eip-7997"
     },
     {
       "source": "eip-8394",
@@ -22753,6 +22740,22 @@
       "target": "eip-1271"
     },
     {
+      "source": "eip-8597",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8597",
+      "target": "eip-4626"
+    },
+    {
+      "source": "eip-8597",
+      "target": "eip-7540"
+    },
+    {
+      "source": "eip-8597",
+      "target": "eip-7575"
+    },
+    {
       "source": "eip-8801",
       "target": "eip-4337"
     },
@@ -22782,19 +22785,23 @@
     },
     {
       "source": "eip-9999",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-9999",
       "target": "eip-165"
     },
     {
       "source": "eip-9999",
-      "target": "eip-4626"
+      "target": "eip-721"
     },
     {
       "source": "eip-9999",
-      "target": "eip-7540"
+      "target": "eip-4906"
     },
     {
       "source": "eip-9999",
-      "target": "eip-7575"
+      "target": "eip-7631"
     },
     {
       "source": "eip-12384",
