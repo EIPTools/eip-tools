@@ -11502,6 +11502,13 @@
       "isERC": true
     },
     {
+      "id": "eip-8591",
+      "eipNo": "8591",
+      "title": "System Registry",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
       "id": "eip-8592",
       "eipNo": "8592",
       "title": "Frame-Scoped SSTORE Write Firewall",
@@ -11512,6 +11519,27 @@
       "id": "eip-8593",
       "eipNo": "8593",
       "title": "Accounts with Rolling One-Time Keys",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
+      "id": "eip-8594",
+      "eipNo": "8594",
+      "title": "Keep transaction sender after SELFDESTRUCT",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8595",
+      "eipNo": "8595",
+      "title": "SHAKE Beacon Block Root in the EVM",
+      "status": "Draft",
+      "isERC": false
+    },
+    {
+      "id": "eip-8596",
+      "eipNo": "8596",
+      "title": "Conservation of Authority Migration Gate",
       "status": "Draft",
       "isERC": true
     },
@@ -22663,6 +22691,66 @@
     {
       "source": "eip-8593",
       "target": "eip-7562"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-161"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-2929"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-3529"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-6780"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-7708"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-7928"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-8037"
+    },
+    {
+      "source": "eip-8594",
+      "target": "eip-8246"
+    },
+    {
+      "source": "eip-8595",
+      "target": "eip-1559"
+    },
+    {
+      "source": "eip-8595",
+      "target": "eip-4788"
+    },
+    {
+      "source": "eip-8595",
+      "target": "eip-7688"
+    },
+    {
+      "source": "eip-8595",
+      "target": "eip-7997"
+    },
+    {
+      "source": "eip-8595",
+      "target": "eip-8526"
+    },
+    {
+      "source": "eip-8596",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8596",
+      "target": "eip-1271"
     },
     {
       "source": "eip-8801",
