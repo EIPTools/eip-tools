@@ -11551,6 +11551,13 @@
       "isERC": true
     },
     {
+      "id": "eip-8601",
+      "eipNo": "8601",
+      "title": "Activation for Dual Nature Token Pairs",
+      "status": "Draft",
+      "isERC": true
+    },
+    {
       "id": "eip-8801",
       "eipNo": "8801",
       "title": "Post-Quantum Account",
@@ -11584,13 +11591,6 @@
       "title": "Grant CROPS Builders (Protocol Guild Members) Transfer Rights Over Milady Maker Tokens",
       "status": "Draft",
       "isERC": false
-    },
-    {
-      "id": "eip-9999",
-      "eipNo": "9999",
-      "title": "Activation for Dual Nature Token Pairs",
-      "status": "Draft",
-      "isERC": true
     },
     {
       "id": "eip-12384",
@@ -22241,6 +22241,10 @@
     },
     {
       "source": "eip-8547",
+      "target": "eip-4337"
+    },
+    {
+      "source": "eip-8547",
       "target": "eip-5267"
     },
     {
@@ -22756,6 +22760,26 @@
       "target": "eip-7575"
     },
     {
+      "source": "eip-8601",
+      "target": "eip-20"
+    },
+    {
+      "source": "eip-8601",
+      "target": "eip-165"
+    },
+    {
+      "source": "eip-8601",
+      "target": "eip-721"
+    },
+    {
+      "source": "eip-8601",
+      "target": "eip-4906"
+    },
+    {
+      "source": "eip-8601",
+      "target": "eip-7631"
+    },
+    {
       "source": "eip-8801",
       "target": "eip-4337"
     },
@@ -22782,26 +22806,6 @@
     {
       "source": "eip-8804",
       "target": "eip-165"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-20"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-165"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-721"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-4906"
-    },
-    {
-      "source": "eip-9999",
-      "target": "eip-7631"
     },
     {
       "source": "eip-12384",
